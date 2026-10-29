@@ -33,6 +33,15 @@
       "Bash(git push)",
       "Bash(gh repo view*)",
       "Bash(gh auth status)",
+      "PowerShell(tripo whoami*)",
+      "PowerShell(tripo balance*)",
+      "PowerShell(tripo doctor*)",
+      "PowerShell(tripo --version)",
+      "PowerShell(tripo models*)",
+      "PowerShell(tripo docs*)",
+      "PowerShell(tripo config list*)",
+      "PowerShell(tripo task get*)",
+      "PowerShell(tripo task list*)",
       "mcp__roblox-studio",
       "mcp__blender"
     ]

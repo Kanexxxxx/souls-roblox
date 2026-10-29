@@ -30,7 +30,12 @@ Regras de uso:
 
 - **Sempre rode `tripo make … --dry-run` primeiro** e mostre o modelo e os créditos ao Kainã.
 - **Só gere de verdade com o OK dele.** No terminal do Claude o CLI roda sem perguntar e já gasta os créditos.
-- Preços (29/10/2026): H3.1 (`--model tripo-v3.1`) ≈ 20 créditos, até ~50 com extras. P2 = 110–130 créditos. Sem `--model`, o CLI costuma escolher o P2, mais caro.
+- Preços medidos em 29/10/2026 com `--dry-run` (H3.1 + PBR, textura padrão / detalhada):
+  - Texto: 20 / 30 créditos.
+  - 1 imagem ou 4 vistas: 30 / 40 créditos.
+  - Malha Ultra: +20.
+  - P2: 110–130. Sem `--model`, o CLI costuma escolher o P2, que é mais caro.
+- Carteiras: os 850 créditos da API vieram do bônus de cadastro e, pelo que diz o CLI, não renovam sozinhos. Os 550 créditos do site tripo3d.ai são outra carteira, que só pode ser usada pelo navegador.
 - Saldo: `tripo balance`. Diagnóstico: `tripo doctor`.
 - Não use o gerador Tripo do MCP do Blender: ele grava a chave dentro do .blend.
 
@@ -56,6 +61,7 @@ Regras de uso:
 | MCP `roblox-studio` | `list_roblox_studios` primeiro (o id muda a cada abertura), depois play, Output, captura de tela, `execute_luau` (no contexto Edit não dá para ler algumas propriedades protegidas, como Lighting.Technology) |
 | MCP `blender` | `get_addon_status` → `get_scene_info` → `execute_blender_code` / `look`. Regras de escala e exportação na seção abaixo |
 | `tools\enviar-asset.ps1 -Arquivo … -Nome …` | Sobe modelo (.fbx .glb .rbxm), imagem (.png .jpg) ou som (.mp3 .ogg .wav) para o Grupo pela Open Cloud e devolve o assetId. Com `-AtualizarId <id>`, envia uma nova versão do mesmo asset (só .fbx) |
+| `py tools\reduzir-textura.py ENTRADA.png SAIDA.png --tamanho 1024 --tipo cor\|normal\|cinza` | Reduz uma textura para 1024, 512 ou 256 uma única vez, com Lanczos, em PNG. O normal map é renormalizado e a aspereza/metal saem em 1 canal |
 | `tools\rodar-luau.ps1 -Codigo '…'` (ou `-Arquivo`) | Roda Luau num servidor do DARK [DEV] na nuvem, sem o Studio aberto, e mostra retorno e prints. Só aponta para o DEV |
 
 ## Pipeline Blender → Roblox (testado em 29/10/2026)
@@ -66,16 +72,36 @@ Regras de uso:
 - Exportar com os presets **"Roblox DARK - Modelo"** ou **"Roblox DARK - Animacao"** da janela Export FBX: só selecionados, FBX Units Scale, sem leaf bones, só ossos deform, texturas embutidas.
 - Limites do Roblox: 20.000 triângulos por malha (a contagem aparece no viewport) e no máximo 4 ossos por vértice.
 
-### Padrão de qualidade máxima (testado em 29/10/2026)
+### Padrão de qualidade (testado em 29/10/2026)
+
+Prioridade do Kainã: **textura com detalhe em todo canto** (referência: Elden Ring), sem pesar o jogo em nenhum aparelho.
 
 - **Entrada vinda do Tripo ou de outra IA: GLB**, o formato nativo deles. Não use o `convert:fbx` do Tripo. Guarde o original em `03_Modelos_3D\_Gerados Tripo`.
 - **Envio ao Roblox: FBX**, com o preset e `tools\enviar-asset.ps1`. No teste, o Roblox criou MeshPart + SurfaceAppearance com os 4 mapas PBR (cor, normal, aspereza, metal) em 1024×1024, idênticos pixel a pixel ao original.
   - O GLB também chega idêntico, mas cria uma pasta a mais e não aceita nova versão.
 - **Texturas:** PNG (nunca JPEG), no máximo 1024×1024 (limite do Roblox). Normal map no padrão OpenGL, que é o do Blender. Salve as imagens em arquivo antes de exportar: o FBX embute a partir do arquivo.
-- **Qualidade máxima no Tripo:** `--model tripo-v3.1 --param pbr=true --param texture_quality=detailed --param geometry_quality=detailed`.
-  - Custa ≈50 créditos a partir de texto e ≈70 a partir de multiview.
-  - O nível `extreme` (8K) não serve: o Roblox reduz para 1024.
-  - A malha Ultra passa de 20k triângulos. Reduza no Blender e asse (bake) o normal map da malha alta na baixa para manter o detalhe.
+- **Níveis do Tripo.** Use sempre `--model tripo-v3.1 --param pbr=true --param texture_quality=detailed`.
+  - A malha Ultra não compensa: o Roblox corta para 20k triângulos e o detalhe da malha vira normal map de qualquer jeito.
+  - A textura `extreme` (8K) também não: o Roblox reduz tudo para 1024.
+
+| Nível | O quê | Entrada | Créditos | No Roblox |
+| --- | --- | --- | --- | --- |
+| A | Chefes e armaduras das 4 classes | 4 vistas da arte | 40 | 3–4 peças, cada uma com texturas próprias de 1024; até 20k triângulos por peça |
+| B | Inimigos comuns, NPCs, armas | 4 vistas ou 1 imagem | 40 | 1–2 peças de 1024; 5–10k triângulos |
+| C | Objetos (barril, caixa, tocha) | texto | 30 | texturas de 512; até 3k triângulos |
+| Cenário | Chão, paredes, rochas | Poly Haven (grátis, CC0) | 0 | MaterialVariant repetível de 1024 |
+
+- **Dividir em peças** (níveis A e B): no Blender, separe a malha, faça UVs novas para cada peça e asse (bake) da textura original do Tripo para texturas de 1024 por peça. Assim a textura grande do Tripo é aproveitada inteira.
+- Os limites de peso são valores iniciais: valide no PER-004 e formalize no GD-012. Use RenderFidelity Automatic (o LOD do Roblox) e CollisionFidelity Box ou Hull nas peças que são só visuais.
+
+### Transferência sem perda (nada de "efeito WhatsApp")
+
+- Os arquivos só passam por Drive, pasta do projeto, Tripo CLI, Blender e Open Cloud: nenhum deles recomprime. **Nunca** passe arquivos por WhatsApp, Discord, print de tela, Google Fotos ou e-mail com "reduzir tamanho".
+- Arte conceitual: baixe o arquivo original (PNG) da ferramenta de IA, nunca um print.
+- Use formatos sem perda em todas as etapas: imagem em PNG; modelo em GLB na entrada e FBX na saída; áudio original em WAV ou FLAC. JPEG e MP3 só quando a fonte já vier assim.
+- Não comprima malhas: no Tripo, não use `compress`; no export glTF do Blender, deixe o Draco desligado e use `export_image_format='AUTO'`, que mantém o PNG.
+- Reduza cada textura **uma vez só**, no fim, com `py tools\reduzir-textura.py`. A ferramenta usa o filtro Lanczos, renormaliza o normal map, não sobrescreve o original e recusa aumentar a imagem.
+- O original do Tripo fica guardado sem alteração em `_Gerados Tripo`. Trabalhe sempre numa cópia.
 - **Melhorar um modelo que já está no jogo:** `tools\enviar-asset.ps1 -Arquivo … -AtualizarId <id>` (só .fbx). O ID continua o mesmo e entra uma nova versão (testado).
 - **Conferir as texturas que o Roblox gerou:** pelo MCP do Studio no modo Edit, com `AssetService:CreateEditableImageAsync(Content.fromAssetId(id))`. A chave Open Cloud não tem permissão para baixar assets.
 
