@@ -5,7 +5,7 @@ Planejamento, cronograma e arte ficam no Google Drive, na pasta "Projeto RPG Sou
 
 ## Ferramentas
 
-As versões estão fixadas em `rokit.toml`: Rojo, Wally, Selene, StyLua e Lune.
+As versões estão fixadas em `rokit.toml`: Rojo, Wally, Selene, StyLua, Lune, Blink e wally-package-types.
 
 ```bash
 rokit install      # instala as ferramentas do projeto
@@ -13,6 +13,13 @@ wally install      # baixa as bibliotecas (Packages/, ServerPackages/, DevPackag
 ```
 
 As bibliotecas escolhidas estão em `wally.toml` e o motivo de cada uma está em `CLAUDE.md`.
+
+Scripts de apoio em `tools/` (leem a chave do `.env`):
+
+```powershell
+tools\enviar-asset.ps1 -Arquivo "C:\...\Espada.fbx" -Nome "Espada Longa"   # sobe para o Grupo
+tools\rodar-luau.ps1 -Codigo 'return #workspace:GetChildren()'           # roda Luau no DEV
+```
 
 ## Rodar no Studio
 
