@@ -9,7 +9,10 @@ As versões estão fixadas em `rokit.toml`: Rojo, Wally, Selene, StyLua e Lune.
 
 ```bash
 rokit install      # instala as ferramentas do projeto
+wally install      # baixa as bibliotecas (Packages/, ServerPackages/, DevPackages/)
 ```
+
+As bibliotecas escolhidas estão em `wally.toml` e o motivo de cada uma está em `CLAUDE.md`.
 
 ## Rodar no Studio
 

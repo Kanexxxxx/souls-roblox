@@ -1,6 +1,6 @@
 {
     "luau-lsp.platform.type": "roblox",
-    "luau-lsp.studioPlugin.enabled": true,
+    "luau-lsp.studioPlugin.enabled": false,
     "luau-lsp.sourcemap.enabled": true,
     "luau-lsp.sourcemap.autogenerate": true,
     "luau-lsp.sourcemap.rojoProjectFile": "default.project.json",
@@ -15,5 +15,6 @@
         "editor.formatOnSave": true
     },
     "files.eol": "\n",
-    "files.insertFinalNewline": true
+    "files.insertFinalNewline": true,
+    "python.terminal.useEnvFile": true
 }

@@ -1,0 +1,28 @@
+name: Verificação
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar ferramentas (rokit.toml)
+        uses: CompeyDev/setup-rokit@v0.2.1
+        with:
+          cache: true
+
+      - name: Baixar bibliotecas (wally.toml)
+        run: wally install
+
+      - name: Lint (Selene)
+        run: selene src
+
+      - name: Formatação (StyLua)
+        run: stylua --check src
+
+      - name: Montar o projeto (Rojo)
+        run: rojo build default.project.json -o build.rbxl
