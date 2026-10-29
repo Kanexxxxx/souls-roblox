@@ -55,7 +55,7 @@ Regras de uso:
 | `rojo sourcemap default.project.json -o sourcemap.json` + `wally-package-types --sourcemap sourcemap.json Packages/` | Tipos das bibliotecas para o autocomplete (rodar depois de `wally install`) |
 | MCP `roblox-studio` | `list_roblox_studios` primeiro (o id muda a cada abertura), depois play, Output, captura de tela, `execute_luau` (no contexto Edit não dá para ler algumas propriedades protegidas, como Lighting.Technology) |
 | MCP `blender` | `get_addon_status` → `get_scene_info` → `execute_blender_code` / `look`. Regras de escala e exportação na seção abaixo |
-| `tools\enviar-asset.ps1 -Arquivo … -Nome …` | Sobe modelo (.fbx .glb .rbxm), imagem (.png .jpg) ou som (.mp3 .ogg .wav) para o Grupo pela Open Cloud e devolve o assetId |
+| `tools\enviar-asset.ps1 -Arquivo … -Nome …` | Sobe modelo (.fbx .glb .rbxm), imagem (.png .jpg) ou som (.mp3 .ogg .wav) para o Grupo pela Open Cloud e devolve o assetId. Com `-AtualizarId <id>`, envia uma nova versão do mesmo asset (só .fbx) |
 | `tools\rodar-luau.ps1 -Codigo '…'` (ou `-Arquivo`) | Roda Luau num servidor do DARK [DEV] na nuvem, sem o Studio aberto, e mostra retorno e prints. Só aponta para o DEV |
 
 ## Pipeline Blender → Roblox (testado em 29/10/2026)
@@ -65,6 +65,19 @@ Regras de uso:
 - Arquivo-modelo: **File → New → DARK Roblox** no Blender (cópia no Drive: `03_Modelos_3D\00 · Modelo Base DARK (1m = 1 stud).blend`). Tem o manequim R15 em tamanho real e a seta da frente na coleção "Referencia (nao exporta)", que não pode ser selecionada. A coleção ativa é "Modelo (exporta)".
 - Exportar com os presets **"Roblox DARK - Modelo"** ou **"Roblox DARK - Animacao"** da janela Export FBX: só selecionados, FBX Units Scale, sem leaf bones, só ossos deform, texturas embutidas.
 - Limites do Roblox: 20.000 triângulos por malha (a contagem aparece no viewport) e no máximo 4 ossos por vértice.
+
+### Padrão de qualidade máxima (testado em 29/10/2026)
+
+- **Entrada vinda do Tripo ou de outra IA: GLB**, o formato nativo deles. Não use o `convert:fbx` do Tripo. Guarde o original em `03_Modelos_3D\_Gerados Tripo`.
+- **Envio ao Roblox: FBX**, com o preset e `tools\enviar-asset.ps1`. No teste, o Roblox criou MeshPart + SurfaceAppearance com os 4 mapas PBR (cor, normal, aspereza, metal) em 1024×1024, idênticos pixel a pixel ao original.
+  - O GLB também chega idêntico, mas cria uma pasta a mais e não aceita nova versão.
+- **Texturas:** PNG (nunca JPEG), no máximo 1024×1024 (limite do Roblox). Normal map no padrão OpenGL, que é o do Blender. Salve as imagens em arquivo antes de exportar: o FBX embute a partir do arquivo.
+- **Qualidade máxima no Tripo:** `--model tripo-v3.1 --param pbr=true --param texture_quality=detailed --param geometry_quality=detailed`.
+  - Custa ≈50 créditos a partir de texto e ≈70 a partir de multiview.
+  - O nível `extreme` (8K) não serve: o Roblox reduz para 1024.
+  - A malha Ultra passa de 20k triângulos. Reduza no Blender e asse (bake) o normal map da malha alta na baixa para manter o detalhe.
+- **Melhorar um modelo que já está no jogo:** `tools\enviar-asset.ps1 -Arquivo … -AtualizarId <id>` (só .fbx). O ID continua o mesmo e entra uma nova versão (testado).
+- **Conferir as texturas que o Roblox gerou:** pelo MCP do Studio no modo Edit, com `AssetService:CreateEditableImageAsync(Content.fromAssetId(id))`. A chave Open Cloud não tem permissão para baixar assets.
 
 ## Bibliotecas escolhidas (não trocar sem motivo forte)
 

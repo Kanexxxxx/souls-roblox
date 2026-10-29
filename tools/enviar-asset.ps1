@@ -4,13 +4,16 @@ Modelos: .fbx .glb .gltf .rbxm · Imagens: .png .jpg .bmp .tga · Sons: .mp3 .og
 
 Uso:
     tools\enviar-asset.ps1 -Arquivo "C:\...\Espada.fbx" -Nome "Espada Longa"
+    tools\enviar-asset.ps1 -Arquivo "C:\...\Espada.fbx" -AtualizarId 123456   # nova versão, mesmo ID (só .fbx)
 #>
 param(
     [Parameter(Mandatory)] [string]$Arquivo,
-    [Parameter(Mandatory)] [string]$Nome,
+    [string]$Nome = "",
     [string]$Descricao = "",
-    [string]$Tipo = ""
+    [string]$Tipo = "",
+    [string]$AtualizarId = ""
 )
+if (-not $Nome -and -not $AtualizarId) { throw "Passe -Nome (asset novo) ou -AtualizarId (nova versão)." }
 $ErrorActionPreference = "Stop"
 . "$PSScriptRoot\ler-env.ps1"
 $vars = Read-DarkEnv
@@ -32,12 +35,17 @@ Add-Type -AssemblyName System.Net.Http
 $client = [System.Net.Http.HttpClient]::new()
 $client.DefaultRequestHeaders.Add("x-api-key", $vars["ROBLOX_OPEN_CLOUD_KEY"])
 
-$pedido = @{
-    assetType = $Tipo
-    displayName = $Nome
-    description = $Descricao
-    creationContext = @{ creator = @{ groupId = $vars["ROBLOX_GROUP_ID"] } }
-} | ConvertTo-Json -Depth 5 -Compress
+if ($AtualizarId) {
+    if ($ext -ne ".fbx") { throw "O Roblox só aceita nova versão de modelo em .fbx." }
+    $pedido = @{ assetId = $AtualizarId } | ConvertTo-Json -Compress
+} else {
+    $pedido = @{
+        assetType = $Tipo
+        displayName = $Nome
+        description = $Descricao
+        creationContext = @{ creator = @{ groupId = $vars["ROBLOX_GROUP_ID"] } }
+    } | ConvertTo-Json -Depth 5 -Compress
+}
 
 $form = [System.Net.Http.MultipartFormDataContent]::new()
 $form.Add([System.Net.Http.StringContent]::new($pedido, [Text.Encoding]::UTF8, "application/json"), "request")
@@ -45,7 +53,13 @@ $bytes = [System.Net.Http.ByteArrayContent]::new([IO.File]::ReadAllBytes((Resolv
 $bytes.Headers.ContentType = [System.Net.Http.Headers.MediaTypeHeaderValue]::Parse($contentType)
 $form.Add($bytes, "fileContent", [IO.Path]::GetFileName($Arquivo))
 
-$resp = $client.PostAsync("https://apis.roblox.com/assets/v1/assets", $form).Result
+if ($AtualizarId) {
+    $msg = [System.Net.Http.HttpRequestMessage]::new([System.Net.Http.HttpMethod]::Patch, "https://apis.roblox.com/assets/v1/assets/$AtualizarId")
+    $msg.Content = $form
+    $resp = $client.SendAsync($msg).Result
+} else {
+    $resp = $client.PostAsync("https://apis.roblox.com/assets/v1/assets", $form).Result
+}
 $corpo = $resp.Content.ReadAsStringAsync().Result
 if (-not $resp.IsSuccessStatusCode) { throw "Envio recusado: $([int]$resp.StatusCode) $corpo" }
 $operacao = ($corpo | ConvertFrom-Json).path
