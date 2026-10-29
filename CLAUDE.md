@@ -24,6 +24,8 @@ Fale sempre em **português (pt-BR)**, simples e direto: o Kainã não é progra
 
 A chave Open Cloud fica em `.env` (`ROBLOX_OPEN_CLOUD_KEY`). **Nunca** imprima, registre ou faça commit dela. Leia do `.env` e envie no header `x-api-key`. Ela tem 11 sistemas (assets do grupo, places, datastores, luau-execution, memory-stores, ordered-data-stores, messaging, universe, thumbnail, developer-products, game-passes).
 
+A chave do Tripo fica no mesmo `.env` (`TRIPO_API_KEY`). Para gerar modelos pelo MCP do Blender (`generate_3d`), leia a chave do `.env` na hora e coloque em `scene.blendermcp_tripo_api_key`, com `blendermcp_use_tripo = True`. Depois de gerar, apague a chave da cena **antes de salvar**, porque o add-on grava a chave dentro do .blend. Cada geração gasta créditos da API do Tripo: confirme com o Kainã antes de gerar.
+
 ## Regras de ouro
 
 1. **Código só nos arquivos de `src/`.** O Rojo sincroniza com o Studio. Nunca edite scripts dentro do Studio (o Rojo sobrescreve) e nunca use `multi_edit` do MCP em scripts sincronizados.
