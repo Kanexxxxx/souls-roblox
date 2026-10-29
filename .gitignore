@@ -1,0 +1,23 @@
+# Arquivos de place (o código vem do Rojo; o mundo fica no Studio/nuvem)
+*.rbxl
+*.rbxlx
+*.rbxm.lock
+*.rbxl.lock
+*.rbxlx.lock
+
+# Gerados
+sourcemap.json
+Packages/
+ServerPackages/
+DevPackages/
+
+# Segredos (chave Open Cloud etc.) — nunca vão para o GitHub
+.env
+*.env
+
+# Blender (backups automáticos)
+*.blend1
+
+# Windows / OneDrive
+Thumbs.db
+desktop.ini
