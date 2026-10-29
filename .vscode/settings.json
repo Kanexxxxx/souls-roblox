@@ -1,3 +1,19 @@
 {
-    "luau-lsp.studioPlugin.enabled": true
+    "luau-lsp.platform.type": "roblox",
+    "luau-lsp.studioPlugin.enabled": true,
+    "luau-lsp.sourcemap.enabled": true,
+    "luau-lsp.sourcemap.autogenerate": true,
+    "luau-lsp.sourcemap.rojoProjectFile": "default.project.json",
+    "luau-lsp.sourcemap.rojoPath": "C:\\Users\\Kanex\\.rokit\\bin\\rojo.exe",
+    "stylua.styluaPath": "C:\\Users\\Kanex\\.rokit\\bin\\stylua.exe",
+    "[luau]": {
+        "editor.defaultFormatter": "JohnnyMorganz.stylua",
+        "editor.formatOnSave": true
+    },
+    "[lua]": {
+        "editor.defaultFormatter": "JohnnyMorganz.stylua",
+        "editor.formatOnSave": true
+    },
+    "files.eol": "\n",
+    "files.insertFinalNewline": true
 }

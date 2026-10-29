@@ -1,0 +1,17 @@
+# Texto sempre com quebra de linha LF (padrão do Rojo/StyLua/Selene)
+* text=auto eol=lf
+
+# Arquivos binários: o Git nunca converte
+*.rbxl binary
+*.rbxlx binary
+*.rbxm binary
+*.rbxmx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.fbx binary
+*.glb binary
+*.blend binary
+*.ogg binary
+*.mp3 binary
+*.wav binary
