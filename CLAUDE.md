@@ -129,5 +129,9 @@ Prioridade do Kainã: **textura com detalhe em todo canto** (referência: Elden 
 - Personagem **híbrido**: esqueleto R15 (animações compartilhadas) + malhas/armaduras próprias.
 - 4 classes no lançamento: Cavaleiro, Shinobi, Feiticeiro, Berserker.
 - Escopo 1.0: Reino Cinzento + Terras Congeladas; as dimensões 3–5 entram em atualizações.
+- **Mundo grande:** o jogo completo terá ≈ 50% do mapa do Elden Ring (~40 km²). Cada dimensão tem ≈ 3×3 km (~10.000×10.000 studs, centralizada na origem). O lançamento sai com ≈ 16 km².
+- **Um place por dimensão** no mesmo universo (os saves são os mesmos), ligados por portais com TeleportService. O grupo do co-op viaja junto. Cada place usa StreamingEnabled. Motivo: acima de ~20 mil studs do centro, a precisão do Roblox começa a falhar.
+- **Montaria no lançamento, só para viajar:** não luta montado e não entra em masmorras nem arenas. Soma-se à viagem rápida entre fogueiras e aos portais.
+- **Mundo grande precisa ser cheio:** algo interessante a cada 30–60 s de caminhada, peças modulares reaproveitadas e geração de terreno.
 - Nome do jogo ainda em aberto (provisório "DARK").
 - **Visual dark fantasy realista, nunca em blocos.** A referência oficial são as 20 imagens de `02_Arte_Conceitual\Ambientes`. As versões quadradas estão em `99_Arquivo (versões antigas)\Ambientes quadrados (estilo bloco - NÃO USAR)`. Em pedidos de imagem ou 3D para IA, **nunca** escreva "Roblox", "blocky", "voxel" ou "Minecraft".
