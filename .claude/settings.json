@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(rojo *)",
+      "PowerShell(selene *)",
+      "PowerShell(stylua *)",
+      "PowerShell(lune *)",
+      "PowerShell(wally *)",
+      "PowerShell(rokit *)",
+      "PowerShell(git status*)",
+      "PowerShell(git diff*)",
+      "PowerShell(git log*)",
+      "PowerShell(git show*)",
+      "PowerShell(git branch*)",
+      "PowerShell(git add *)",
+      "PowerShell(git commit *)",
+      "PowerShell(git push)",
+      "PowerShell(gh repo view*)",
+      "PowerShell(gh auth status)",
+      "Bash(rojo *)",
+      "Bash(selene *)",
+      "Bash(stylua *)",
+      "Bash(lune *)",
+      "Bash(wally *)",
+      "Bash(rokit *)",
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git show*)",
+      "Bash(git branch*)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push)",
+      "Bash(gh repo view*)",
+      "Bash(gh auth status)",
+      "mcp__roblox-studio",
+      "mcp__blender"
+    ]
+  }
+}
