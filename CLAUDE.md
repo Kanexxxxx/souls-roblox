@@ -24,7 +24,15 @@ Fale sempre em **português (pt-BR)**, simples e direto: o Kainã não é progra
 
 A chave Open Cloud fica em `.env` (`ROBLOX_OPEN_CLOUD_KEY`). **Nunca** imprima, registre ou faça commit dela. Leia do `.env` e envie no header `x-api-key`. Ela tem 11 sistemas (assets do grupo, places, datastores, luau-execution, memory-stores, ordered-data-stores, messaging, universe, thumbnail, developer-products, game-passes).
 
-A chave do Tripo fica no mesmo `.env` (`TRIPO_API_KEY`). Para gerar modelos pelo MCP do Blender (`generate_3d`), leia a chave do `.env` na hora e coloque em `scene.blendermcp_tripo_api_key`, com `blendermcp_use_tripo = True`. Depois de gerar, apague a chave da cena **antes de salvar**, porque o add-on grava a chave dentro do .blend. Cada geração gasta créditos da API do Tripo: confirme com o Kainã antes de gerar.
+**Tripo (geração 3D):** use o CLI oficial `tripo` (pacote npm `tripo-cli`). O login já está feito: perfil `default`, região `ov`, chave guardada em `~/.tripo/config.json`, fora do repositório. Os modelos gerados vão para o Drive, em `03_Modelos_3D\_Gerados Tripo` (`default_output_dir`). A telemetria está desligada (`TRIPO_ANALYTICS_ENABLED=0`).
+
+Regras de uso:
+
+- **Sempre rode `tripo make … --dry-run` primeiro** e mostre o modelo e os créditos ao Kainã.
+- **Só gere de verdade com o OK dele.** No terminal do Claude o CLI roda sem perguntar e já gasta os créditos.
+- Preços (29/10/2026): H3.1 (`--model tripo-v3.1`) ≈ 20 créditos, até ~50 com extras. P2 = 110–130 créditos. Sem `--model`, o CLI costuma escolher o P2, mais caro.
+- Saldo: `tripo balance`. Diagnóstico: `tripo doctor`.
+- Não use o gerador Tripo do MCP do Blender: ele grava a chave dentro do .blend.
 
 ## Regras de ouro
 

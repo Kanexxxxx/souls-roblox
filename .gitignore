@@ -18,6 +18,10 @@ DevPackages/
 # Blender (backups automáticos)
 *.blend1
 
+# Tripo CLI (os modelos gerados vão para o Drive, 03_Modelos_3D\_Gerados Tripo)
+tripo-out/
+.tripo/
+
 # Windows / OneDrive
 Thumbs.db
 desktop.ini
