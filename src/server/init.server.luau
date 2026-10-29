@@ -1,1 +1,1 @@
-print("Hello world, from server!")
+print("[DARK] Servidor iniciado — Rojo sincronizando ao vivo.")
