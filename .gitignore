@@ -25,3 +25,9 @@ tripo-out/
 # Windows / OneDrive
 Thumbs.db
 desktop.ini
+
+# Cópia local do Drive (arte, modelos, docs) — o original fica no Drive 179
+Drive-DARK/
+
+# Obsidian (cofre local)
+.obsidian/
