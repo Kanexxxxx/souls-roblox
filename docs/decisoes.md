@@ -21,13 +21,13 @@
   - **Propriedade intelectual:** as mecânicas podem ser usadas à vontade; nomes, personagens, arte, música e textos são sempre próprios. Nunca copie Torrent, "YOU DIED", Estus, Malenia ou "fogueira". O termo "Oco", que vem da premissa, deve ser revisto na GD-013.
 - Nome do jogo ainda em aberto (provisório "DARK").
 - **Mundo (cenário) dark fantasy realista, nunca em blocos.** A referência oficial são as 20 imagens de `02_Arte_Conceitual\Ambientes`. As versões quadradas estão em `99_Arquivo (versões antigas)\Ambientes quadrados (estilo bloco - NÃO USAR)`. Em pedidos de imagem ou 3D para IA, **nunca** escreva "Roblox", "blocky", "voxel" ou "Minecraft".
-- **Estilo dos personagens: EM ABERTO (28/11/2026).** O Kainã acha que nem tudo precisa ser realista: no Roblox a graça é o boneco quadradinho.
-  - Contagem da arte atual (Redesign v3, 94 personagens; os números 12, 15, 30, 37, 40 e 41 não existem): **92 em blocos** (corpo de cubos com textura realista), **1 misto** (059, cabeça de cão realista e corpo em bloco) e **1 orgânico** (051 Rato dos Lacres).
-  - Opções:
-    - **A.** Tudo em bloco com material realista: coerente e com cara de Roblox.
-    - **B.** Jogador e NPCs humanos em bloco (R15); monstros e chefes orgânicos e realistas, para dar contraste e ameaça. É a recomendação do Claude.
-  - Regra: misturar só seguindo um critério fixo (ex.: B), nunca personagem a personagem.
-  - Decidir **antes** de gastar créditos do Tripo com personagens.
+- **Estilo dos personagens: opção B (decidido pelo Kainã em 28/11/2026).**
+  - **Jogador e NPCs humanos em bloco** (corpo R15 de cubos, com material realista), como na arte do Redesign. No Roblox a graça é o boneco quadradinho.
+  - **Monstros, criaturas e chefes orgânicos e realistas**, para dar contraste e ameaça. A arte em bloco desses personagens serve como referência de silhueta, cor e equipamento; para o Tripo, a arte precisa ser refeita orgânica antes de gerar o 3D.
+  - Regra fixa: quem é humano (ou raça jogável: Humano, Elfo e a raça monstro, todas no corpo R15) fica em bloco; quem não é humano fica orgânico. Nunca decidir personagem a personagem.
+  - Contagem da arte atual (Redesign v3, 94 personagens; os números 12, 15, 30, 37, 40 e 41 não existem): 92 em blocos, 1 misto (059) e 1 orgânico (051). Separar quais são monstros e chefes antes de gerar.
+  - **Nenhum personagem vem da internet (decidido pelo Kainã em 28/11/2026).** Os ~94 personagens do Redesign (classes, NPCs, monstros e chefes) são todos modelados no Tripo a partir da arte, cada um no tamanho certo (há chefes enormes e monstros bem pequenos), e depois animados. Da internet só entram **animações** (Mixamo, para o esqueleto R15 e para humanoides).
+  - Cada monstro vive no **ambiente natural** da sua dimensão. A pesquisa de assets foca no que falta: **mundos, construções e ambientes** (quanto mais coisa dentro do mundo, melhor).
 - **Tripo:** o site está no plano **Pro** do Kainã. Os modelos gerados são dele e podem ter uso comercial; não precisa conferir licença a cada modelo.
 - **Testes grátis** de ferramentas pagas: podem ser usados se a ferramenta for realmente boa. Antes de assinar:
   - confirmar com o Kainã qual teste;

@@ -11,7 +11,7 @@ Pesquisado em 28/11/2026. Licenças e preços mudam: **confira a página da lice
 - **No Roblox, o asset fica privado no Grupo.** Nunca publique na Creator Store como modelo grátis: isso é redistribuir.
 - **Nada da Toolbox ou da Creator Store com scripts** (risco de backdoor). Se usar algo de lá, só a malha.
 - **Tudo passa pelo pipeline** (`docs/pipeline-3d.md`): limites de malha do Roblox, textura de 1024 px e escala.
-- **Visual do cenário:** realista, dark fantasy (o estilo dos personagens está em aberto, veja `docs/decisoes.md`). Kits estilizados ou low-poly (Kenney, KayKit, Quaternius, Synty) **não servem** para o visual final, só para blockout e testes.
+- **Visual do cenário:** realista, dark fantasy (personagens: humanos em bloco, monstros e chefes orgânicos, veja `docs/decisoes.md`). Kits estilizados ou low-poly (Kenney, KayKit, Quaternius, Synty) **não servem** para o visual final, só para blockout e testes.
 
 ## Contas que o Kainã precisa criar (todas grátis)
 

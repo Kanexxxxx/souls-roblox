@@ -23,7 +23,7 @@ Para procurar algo nas notas, use `obsidian search` (o repo é um cofre do Obsid
 | Cópia de trabalho de arte, modelos e docs | `Drive-DARK\` na raiz do repo, fora do Git. **Trabalhe aqui.** |
 | Drive (original na nuvem) | Conta **179** (`H:`): `H:\Meu Drive\04 — PROJETOS\Programação\Jogos\Projeto RPG Souls-like Roblox`. Os Google Docs ficam na conta 684, que é a do conector |
 | Planilha mestre | `Drive-DARK\00_Gestão\Checklist Mestre — DARK (v3, sem prazo).xlsx`. Leia e atualize com Python/openpyxl (`py`). Aba Tarefas: B=Área, F=Escopo, G=Fase, M=Status, N=Concluído em, O=Observações. A v2 (com prazo) está em `99_Arquivo` |
-| Arte conceitual **atual** | `Drive-DARK\02_Arte_Conceitual\Personagens\Redesign (personagens únicos)` (94 personagens, 4 vistas cada; estilo em aberto, veja `docs/decisoes.md`). A v1 e a v2 (Chefes, Inimigos, NPCs etc.) e os nomes antigos do GDD (Soldado Oco, Cavaleiro Caído…) estão **superados** e ficam em `99_Arquivo (versões antigas)\Personagens v1 e v2 (superados pelo Redesign)` |
+| Arte conceitual **atual** | `Drive-DARK\02_Arte_Conceitual\Personagens\Redesign (personagens únicos)` (94 personagens, 4 vistas cada; estilo **B**: humanos em bloco, monstros e chefes orgânicos, veja `docs/decisoes.md`). A v1 e a v2 (Chefes, Inimigos, NPCs etc.) e os nomes antigos do GDD (Soldado Oco, Cavaleiro Caído…) estão **superados** e ficam em `99_Arquivo (versões antigas)\Personagens v1 e v2 (superados pelo Redesign)` |
 
 **Sincronizar com o Drive só no fim do dia** (ou quando a sessão estiver acabando): rode `tools\sincronizar-drive.ps1 -Simular`, confira, rode sem `-Simular` e avise o Kainã. Ao mover ou renomear algo dentro de `Drive-DARK\`, anote em `Drive-DARK\_movimentos-pendentes-no-drive.txt` (`origem => destino`) para o Drive acompanhar.
 
@@ -50,7 +50,7 @@ A chave Open Cloud fica em `.env` (`ROBLOX_OPEN_CLOUD_KEY`). **Nunca** imprima, 
 6. Commits em português, terminando com a linha de coautoria do Claude.
 7. Depois de cada tarefa: Status = Feito e "Concluído em" na planilha, e atualize a % em `docs/ESTADO.md`.
 8. Configure as coisas **de forma completa na primeira vez**: o Kainã não gosta de voltar para editar configuração.
-9. **Nada genérico.** Mundo realista, dark fantasy, nunca em blocos. O estilo dos personagens está em aberto (`docs/decisoes.md`). Mundo **não** se monta com formas geométricas feitas por código (foi o que deixou o mapa genérico em 28/11): use assets escaneados/PBR, modelos gerados a partir da arte e terreno esculpido.
+9. **Nada genérico.** Mundo realista, dark fantasy, nunca em blocos. Personagens: jogador e humanos em bloco, monstros e chefes orgânicos e realistas (opção B, `docs/decisoes.md`). Mundo **não** se monta com formas geométricas feitas por código (foi o que deixou o mapa genérico em 28/11): use assets escaneados/PBR, modelos gerados a partir da arte e terreno esculpido.
 
 ## Ferramentas
 
