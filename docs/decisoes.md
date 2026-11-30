@@ -50,3 +50,9 @@
 - **Blender (30/11/2026):** Rigify (rig dos monstros e chefes) e Node Wrangler (materiais) ficam ligados. Nenhum outro complemento externo entra sem autorização.
 - **Agentes narrativos (30/11/2026):** são só 2, o Arquiteto de Personagens e o Diretor Narrativo, em `.claude/agents`. Eles leem o GDD e estas decisões, e só gravam propostas em `docs/propostas/`. O canon muda só com o OK do Kainã.
 - **Voz sem atores (30/11/2026):** só voz sintética grátis e local (Piper e Chatterbox, testados em 30/11). Nada de serviço pago nem de crédito, e ninguém tem a voz clonada sem autorização. A escolha da voz ainda é do Kainã.
+- **Foco e respostas de 30/11 (à noite):**
+  - **Prioridade:** primeiro o **primeiro mundo (Reino Cinzento)**, junto com a **história e o roteiro**. O resto espera.
+  - **Três finais:** quem desenvolve é o Diretor Narrativo, dentro do trabalho da história. Continua proposta até o OK do Kainã.
+  - **NG+:** "talvez tenha". A decisão final fica para depois do roteiro.
+  - **Perguntas técnicas** (skills, agentes, ferramentas): o Claude decide sozinho, do jeito mais seguro (deixa como está até precisar), e não pergunta ao Kainã.
+  - **ElevenLabs:** só uma estimativa de custo foi pedida. Nada foi comprado, e a regra "sem compras" continua.

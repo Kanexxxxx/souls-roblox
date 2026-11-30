@@ -18,22 +18,17 @@
 - Tudo o que dependia das respostas foi feito. O resto espera o Kainã (lista abaixo).
 - Ainda de antes: a linha do CLAUDE.md em "Leia sob demanda" ficou sem aplicar, porque o conteúdo não foi achado.
 
-## Próximo passo
+## Próximo passo (foco do Kainã: primeiro mundo + história + roteiro)
 
-1. Quando chegar a 1ª imagem de monstro do ChatGPT: análise, preparo, dry-run e créditos estimados para o OK (`docs/pipeline-3d.md`).
-2. Etapa 0: mapa dos 94 (com o Arquiteto, se autorizado) e backup `.rbxm` antes de apagar o mundo de teste.
-3. Pilotos P1–P6 (PLANO, parte 14). P3 e P6 podem usar o JangaFX só para avaliar.
+1. Diretor Narrativo: história principal e roteiro do Reino Cinzento (com os três finais como proposta). Depois, o Arquiteto faz as fichas dos personagens desse mundo.
+2. Com o roteiro pronto: contar as falas e dar o custo exato da voz (grátis × ElevenLabs).
+3. Montar o Reino Cinzento (Etapa 0: backup `.rbxm` antes de apagar o mundo de teste).
 
 ## Arquivos-chave
 
-`docs/PLANO_DE_PRODUCAO_DARK.md` (parte 16) · `docs/decisoes.md` · `docs/ESTADO.md` · `docs/pipeline-3d.md` · planilha v3
+`docs/decisoes.md` (fim) · `docs/PLANO_DE_PRODUCAO_DARK.md` (parte 16) · `docs/ESTADO.md` · planilha v3
 
-## Decisões pendentes do Kainã (PLANO, parte 16)
+## Pendências
 
-- **Ferramentas:**
-  - vfxskill no lugar da `roblox-vfx`?
-  - manter os 5 agentes `roblox-asset-*`?
-  - trocar a `scenario-blender-expert` pela cópia de 29/11?
-- **Voz:** qual voz usar, e de onde vem a voz feminina (Kokoro ou áudio autorizado)?
-- **História:** manter os três finais (forma e momento)? Pedir o mapa dos 94 ao Arquiteto?
-- **Antigas:** datas do GDD × sem prazo, NG+ (lançamento × Atualização 3), EULA do Fab, `Maw J Laygo.fbx`, conector órfão, aba Ferramentas e nomes antigos na planilha.
+- Técnicas (skills, agentes, ferramentas): o Claude decide; não perguntar ao Kainã.
+- Do Kainã, só quando chegar a hora: ouvir as vozes (`DARK-brutos	este-voz-30-11\saida\ouvir.html`), NG+ (talvez) e a 1ª imagem de monstro do ChatGPT.
