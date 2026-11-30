@@ -39,7 +39,7 @@ Continue a construção do primeiro mundo do DARK, o Reino Cinzento, do ponto on
 
 4. ORDEM DO TRABALHO (cada etapa só depois do meu OK):
    1. Etapa 0: backup .rbxm do mundo atual em 99_Arquivo antes de apagar qualquer coisa. Apagar e refazer já está autorizado.
-   2. Planta do mundo vista de cima, no tamanho novo, com as áreas da Etapa 3, as vilas e as missões secundárias (Aldeia inicial, Estrada do Rei e ponte quebrada, Floresta Podre, Cemitério e Catacumbas…), o caminho principal, os marcos e os atalhos. Me mostre antes de construir.
+   2. Planta do mundo vista de cima, no tamanho novo, com as áreas da Etapa 3 (Aldeia inicial, Estrada do Rei e ponte quebrada, Floresta Podre, Cemitério e Catacumbas…), as vilas, as missões secundárias, o caminho principal, os marcos e os atalhos. Me mostre antes de construir.
    3. Relevo esculpido (P6) e limites do mapa.
    4. Piloto P1 (arco gótico + muralha com MAT_PedraAntiga) no padrão de qualidade.
    5. Depois, área por área, com terreno, materiais PBR, grama, vegetação, construções e iluminação.
