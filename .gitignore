@@ -31,3 +31,9 @@ Drive-DARK/
 
 # Obsidian (cofre local)
 .obsidian/
+
+# Skills e agentes do Claude: a fonte é a biblioteca C:\Users\Kanex\Skills-Biblioteca (correção C5, 30/11/2026).
+# Para refazer as pastas, veja "Skills e agentes" em docs/ESTADO.md (instalar.ps1 -Pacote dark e -Agentes).
+# O .claude/settings.json continua no Git.
+.claude/skills/
+.claude/agents/
