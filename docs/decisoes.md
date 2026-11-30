@@ -56,3 +56,8 @@
   - **NG+:** "talvez tenha". A decisão final fica para depois do roteiro.
   - **Perguntas técnicas** (skills, agentes, ferramentas): o Claude decide sozinho, do jeito mais seguro (deixa como está até precisar), e não pergunta ao Kainã.
   - **ElevenLabs:** só uma estimativa de custo foi pedida. Nada foi comprado, e a regra "sem compras" continua.
+- **Ferramentas do Claude (30/11, à noite):**
+  - Os 5 agentes `roblox-asset-*` saíram do projeto e ficam guardados na biblioteca para o Kainã estudar. No projeto ficam só os 2 narrativos.
+  - `scenario-blender-expert`: fica só a versão de 29/11.
+  - vfxskill × `roblox-vfx`: o Kainã quer **ver as duas em ação** antes de escolher. As duas ficam até a demonstração lado a lado.
+  - Vozes: o Kainã vai ouvir depois. O mapa dos 94: o Kainã pede ao Arquiteto quando quiser.

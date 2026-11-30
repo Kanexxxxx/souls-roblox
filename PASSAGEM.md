@@ -12,6 +12,7 @@
 - PIPELINE e ESTADO atualizados. Progresso: **2,9%** (25 de 859).
 - **Planilha:** a local continha tudo o que estava no Drive e mais 4 notas, então virou a versão mesclada (backup das duas em `DARK-brutos\backups\planilha-30-11\`). AMB-009 está Feito; SOM-001 e GD-084 estão em andamento.
 - Drive sincronizado (sem apagar nada) e GitHub em dia.
+- À noite: 5 agentes `roblox-asset-*` fora do projeto (guardados), `scenario-blender-expert` de 29/11, aba Ferramentas da planilha atualizada.
 
 ## Onde parou
 
@@ -22,7 +23,8 @@
 
 1. Diretor Narrativo: história principal e roteiro do Reino Cinzento (com os três finais como proposta). Depois, o Arquiteto faz as fichas dos personagens desse mundo.
 2. Com o roteiro pronto: contar as falas e dar o custo exato da voz (grátis × ElevenLabs).
-3. Montar o Reino Cinzento (Etapa 0: backup `.rbxm` antes de apagar o mundo de teste).
+3. Demonstração em ação: vfxskill × `roblox-vfx` lado a lado (o Kainã escolhe vendo).
+4. Montar o Reino Cinzento (Etapa 0: backup `.rbxm` antes de apagar o mundo de teste).
 
 ## Arquivos-chave
 

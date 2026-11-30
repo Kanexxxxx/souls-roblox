@@ -58,26 +58,28 @@ Para atualizar: rode o cálculo com `py` + openpyxl (agrupando por coluna B = Á
 | rojo 7.7.1 · wally 0.3.2 · selene 0.32.0 · stylua 2.6.0 · lune 0.11.1 · blink 0.18.9 · wally-package-types 1.7.0 · rokit 1.2.0 | ✅ Últimas versões (conferido em 28/11) |
 | tripo-cli 0.11.4 | ✅ Atualizado em 28/11. Usado só pela CLI (não está ligado como MCP, e não precisa) |
 | MCPs: roblox-studio, blender, higgsfield, google drive | ✅ Ligados neste projeto |
-| Skills e agentes do projeto | ✅ 68 skills e 7 agentes, fora do Git (veja "Skills e agentes" abaixo) |
+| Skills e agentes do projeto | ✅ 68 skills e 2 agentes, fora do Git (veja "Skills e agentes" abaixo) |
 | Biblioteca (`C:\Users\Kanex\Skills-Biblioteca`) | ✅ 677 skills e 83 agentes (contagem de 30/11) |
 | `tools\` | ✅ enviar-asset, rodar-luau, reduzir-textura, ler-env, sincronizar-drive |
 | Blender 5.2 | ✅ Rigify (rig de monstros e chefes) e Node Wrangler (materiais) ligados em 30/11. Nenhum outro complemento externo sem autorização |
 | JangaFX (EmberGen, LiquiGen, IlluGen, GeoGen) | 🔧 Instalados, em teste grátis até ≈29/12/2026. **Só para avaliar** (P3 e P6): o que sair do teste não vai para o jogo publicado. Nada de compra |
 | Audacity 4.0.2 | ✅ Instalado (cortar, normalizar, 48 kHz). Não usar a nuvem audio.com |
 | Voz sintética (Piper e Chatterbox) | ✅ Testados em 30/11, grátis e no PC (resultado no PLANO, parte 8.2). Falta o Kainã escolher a voz |
-| vfxskill | 🔧 Testada isolada em 30/11 (PLANO, parte 7.1). Instalar e tirar a `roblox-vfx` é decisão do Kainã |
+| vfxskill | 🔧 Testada isolada em 30/11 (PLANO, parte 7.1). O Kainã quer ver as duas em ação, lado a lado, antes de escolher |
 | Contas Epic Games (Fab/Megascans), Adobe ID (Mixamo), Rokoko e itch.io | ⏳ O Kainã está criando e deixando logado no Chrome (28/11) |
 | Destruição de cenário | ⏳ Pré-fratura no Blender. O Cell Fracture não vem mais com o Blender: virou extensão, e só entra com autorização |
 
 ## Skills e agentes
 
-- Ficam em `.claude\skills` (68) e `.claude\agents` (7), **fora do Git** desde 30/11. A fonte é a biblioteca, e o backup dela é o repositório `Kanexxxxx/grok`.
-- Agentes: os 5 `roblox-asset-*` (`-anim`, `-map`, `-mesh`, `-sfx`, `-vfx`) e os 2 narrativos (`arquiteto-de-personagens` e `diretor-narrativo`), que só gravam propostas em `docs/propostas/`.
+- Ficam em `.claude\skills` (68) e `.claude\agents` (2), **fora do Git** desde 30/11. A fonte é a biblioteca, e o backup dela é o repositório `Kanexxxxx/grok`.
+- Agentes: só os 2 narrativos (`arquiteto-de-personagens` e `diretor-narrativo`), que só gravam propostas em `docs/propostas/`.
+- Os 5 `roblox-asset-*` (`-anim`, `-map`, `-mesh`, `-sfx`, `-vfx`) saíram do projeto em 30/11. Ficam guardados em `Skills-Biblioteca\agentes` (e cópia em `DARK-brutos\backups\30-11-noite\agents`) para o Kainã estudar.
+- `scenario-blender-expert`: agora é a versão de 29/11 da biblioteca (a de 18/11 está no mesmo backup).
 - Para refazer as pastas num PC novo (depois, reinicie a sessão do Claude):
 
 ```powershell
 C:\Users\Kanex\Skills-Biblioteca\instalar.ps1 -Projeto C:\Users\Kanex\dark -Pacote dark
-C:\Users\Kanex\Skills-Biblioteca\instalar.ps1 -Projeto C:\Users\Kanex\dark -Agentes roblox-asset-anim,roblox-asset-map,roblox-asset-mesh,roblox-asset-sfx,roblox-asset-vfx,arquiteto-de-personagens,diretor-narrativo
+C:\Users\Kanex\Skills-Biblioteca\instalar.ps1 -Projeto C:\Users\Kanex\dark -Agentes arquiteto-de-personagens,diretor-narrativo
 ```
 
 - O pacote `dark` (`pacotes\dark.txt`) é gerado pelo `ferramentas\gerar_catalogo.py` e bate com as 68 skills do projeto (conferido em 30/11).
