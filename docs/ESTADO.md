@@ -1,10 +1,11 @@
 # Estado do DARK
 
-Atualizado em **28/11/2026**. **Sem prazo de lançamento**: o projeto anda no ritmo do dia e o progresso é medido em %.
+Atualizado em **30/11/2026**. **Sem prazo de lançamento**: o projeto anda no ritmo do dia e o progresso é medido em %.
 
 ## Progresso
 
 O cálculo vem da aba Tarefas da planilha `Drive-DARK\00_Gestão\Checklist Mestre — DARK (v3, sem prazo).xlsx`:
+
 - Conta só as tarefas do escopo **Lançamento 1.0** (859). Há mais 688 de pós-lançamento.
 - % = tarefas **Feitas** ÷ total da área. "Em andamento" não entra na conta.
 
@@ -37,7 +38,8 @@ Para atualizar: rode o cálculo com `py` + openpyxl (agrupando por coluna B = Á
   - Raio-X de 28/11: o mundo publicado é teste (props repetidos em simetria, terreno 62% rocha, Neon como luz). O Kainã autorizou **apagar e refazer**; falta abrir o Studio em modo edição e exportar o `.rbxm` de backup antes.
 - **Biblioteca de assets (28/11):** pesquisa completa em `docs/biblioteca-de-assets/`.
   - Baixados, todos com licença registrada: 150 modelos e 128 texturas e céus para as 5 dimensões, além de VFX, sons, interface e 15 pacotes de animação (Mixamo e Quaternius).
-  - Falta o Megascans, que depende de aceitar o EULA do Fab.
+  - Megascans: já baixados e convertidos (30/11). Falta o Kainã confirmar que o EULA do Fab foi aceito.
+  - A contagem de 29/11 achou 32 Megascans e 27 Poly Haven convertidos (o inventário dizia 35 e 30): recontar na revisão.
 - **Personagens:** valem os **94 do Redesign**, a versão 3, em `02_Arte_Conceitual\Personagens\Redesign (personagens únicos)`, com 4 vistas cada. Os números 12, 15, 30, 37, 40 e 41 não existem.
   - A v1 e a v2 foram para `99_Arquivo`.
   - Estilo contado em 28/11: **92 em blocos** (com textura realista), 1 misto (059) e 1 orgânico (051).
@@ -52,12 +54,31 @@ Para atualizar: rode o cálculo com `py` + openpyxl (agrupando por coluna B = Á
 | O quê | Situação |
 | --- | --- |
 | rojo 7.7.1 · wally 0.3.2 · selene 0.32.0 · stylua 2.6.0 · lune 0.11.1 · blink 0.18.9 · wally-package-types 1.7.0 · rokit 1.2.0 | ✅ Últimas versões (conferido em 28/11) |
-| tripo-cli 0.11.4 | ✅ Atualizado em 28/11. Também roda como MCP (`tripo mcp`) |
+| tripo-cli 0.11.4 | ✅ Atualizado em 28/11. Usado só pela CLI (não está ligado como MCP, e não precisa) |
 | MCPs: roblox-studio, blender, higgsfield, google drive | ✅ Ligados neste projeto |
-| Skills do projeto (`.claude\skills`) | ✅ scenario-blender-expert, asset-optimization, obsidian-cli, obsidian-markdown, systematic-debugging, verification-before-completion |
+| Skills e agentes do projeto | ✅ 68 skills e 7 agentes, fora do Git (veja "Skills e agentes" abaixo) |
+| Biblioteca (`C:\Users\Kanex\Skills-Biblioteca`) | ✅ 677 skills e 83 agentes (contagem de 30/11) |
 | `tools\` | ✅ enviar-asset, rodar-luau, reduzir-textura, ler-env, sincronizar-drive |
+| Blender 5.2 | ✅ Rigify (rig de monstros e chefes) e Node Wrangler (materiais) ligados em 30/11. Nenhum outro complemento externo sem autorização |
+| JangaFX (EmberGen, LiquiGen, IlluGen, GeoGen) | 🔧 Instalados, em teste grátis até ≈29/12/2026. **Só para avaliar** (P3 e P6): o que sair do teste não vai para o jogo publicado. Nada de compra |
+| Audacity 4.0.2 | ✅ Instalado (cortar, normalizar, 48 kHz). Não usar a nuvem audio.com |
+| Voz sintética (Piper e Chatterbox) | ✅ Testados em 30/11, grátis e no PC (resultado no PLANO, parte 8.2). Falta o Kainã escolher a voz |
+| vfxskill | 🔧 Testada isolada em 30/11 (PLANO, parte 7.1). Instalar e tirar a `roblox-vfx` é decisão do Kainã |
 | Contas Epic Games (Fab/Megascans), Adobe ID (Mixamo), Rokoko e itch.io | ⏳ O Kainã está criando e deixando logado no Chrome (28/11) |
-| Destruição de cenário | ⏳ Pré-fratura no Blender (Cell Fracture). Nada a instalar |
+| Destruição de cenário | ⏳ Pré-fratura no Blender. O Cell Fracture não vem mais com o Blender: virou extensão, e só entra com autorização |
+
+## Skills e agentes
+
+- Ficam em `.claude\skills` (68) e `.claude\agents` (7), **fora do Git** desde 30/11. A fonte é a biblioteca, e o backup dela é o repositório `Kanexxxxx/grok`.
+- Agentes: os 5 `roblox-asset-*` (`-anim`, `-map`, `-mesh`, `-sfx`, `-vfx`) e os 2 narrativos (`arquiteto-de-personagens` e `diretor-narrativo`), que só gravam propostas em `docs/propostas/`.
+- Para refazer as pastas num PC novo (depois, reinicie a sessão do Claude):
+
+```powershell
+C:\Users\Kanex\Skills-Biblioteca\instalar.ps1 -Projeto C:\Users\Kanex\dark -Pacote dark
+C:\Users\Kanex\Skills-Biblioteca\instalar.ps1 -Projeto C:\Users\Kanex\dark -Agentes roblox-asset-anim,roblox-asset-map,roblox-asset-mesh,roblox-asset-sfx,roblox-asset-vfx,arquiteto-de-personagens,diretor-narrativo
+```
+
+- O pacote `dark` (`pacotes\dark.txt`) é gerado pelo `ferramentas\gerar_catalogo.py` e bate com as 68 skills do projeto (conferido em 30/11).
 
 ## Créditos de geração
 

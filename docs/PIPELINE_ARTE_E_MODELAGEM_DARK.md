@@ -327,11 +327,11 @@ Cascadeur (Indie, pago) só entra se o Blender não der peso suficiente aos golp
 | Blender 5.2 (EEVEE + simulation zone) | Folhas próprias: cinza, brasa, névoa do Vazio, gelo | grátis | ✅ (Mantaflow na 5.2: não verificado) | Essencial |
 | Effekseer 1.80.8 | Efeito mágico estilizado (runas, anéis), exporta a folha pronta | grátis, MIT | ➕ | Recomendada |
 | Material Maker / Screaming Brain | Ruído sem emenda que rola no `Trail` e no `Beam` | grátis, MIT / CC0 | ➕ / ✅ | Recomendada |
-| `vfxskill` (adnvli, na quarentena) | Método medido para VFX sério: ~5 cores, camadas pretas, orçamento, captura quadro a quadro | grátis, MIT. **Nunca rodar `upload.mjs`** | ➕ (com OK) | Recomendada (substitui a `roblox-vfx` no DARK) |
-| `roblox-vfx` (SyphoDev) | Estilo anime por padrão, ~250 MB, contexto caro | licença própria "free" | 🔧 desligar no DARK | Redundante |
+| `vfxskill` (adnvli, na quarentena) | Método medido para VFX sério: ~5 cores, camadas pretas, orçamento, captura quadro a quadro | grátis, MIT. **Nunca rodar `upload.mjs`** | ➕ (testada em 30/11: boa para cinza, brasa e poeira; a fumaça saiu com cara de anime) | Recomendada. Instalar e tirar a `roblox-vfx` é decisão do Kainã (PLANO 7.1) |
+| `roblox-vfx` (SyphoDev) | Estilo anime por padrão, contexto caro. Ocupa 1,3 MB; os ~250 MB são uma preparação que nunca foi feita aqui | licença própria "free" | 🔧 fica no DARK até a decisão sobre o `vfxskill` | Redundante |
 | Layout `Custom` de flipbook (1–64 por eixo) | Usar as folhas 16×4 e 20×4 sem remontar | nativo, **beta** desde 13/10/2025 | ➕ (beta) | Experimental |
 | `ParticleEmitter2D` | Só interface (tela de morte) | nativo, beta, ainda não publica | ⛔ por agora | Não agora |
-| EmberGen (JangaFX) | Fumaça e fogo volumétricos | US$ 300 no 1º ano, depois US$ 180/ano | ⛔ por agora | Só com OK, depois do piloto |
+| EmberGen (JangaFX) | Fumaça e fogo volumétricos | Instalado; teste grátis ativo até ≈29/12/2026, sem uso comercial. A licença paga (US$ 300 no 1º ano, depois US$ 180/ano) fica só como alternativa futura: **nada de compra** (30/11) | 🔧 só para avaliar, no P3 | O que sair do teste não vai para o jogo publicado |
 | Skills do MCP do Studio (`rbx-perf-profiling`, `rbx-device-simulator-lua`, `rbx-network-simulator`, `rbx-scene-analysis`) | Medir o custo do efeito, celular simulado, atraso de rede | grátis | ✅ | Essencial |
 
 **O que já serve sem trabalho (medido no disco):**
@@ -435,7 +435,7 @@ Cascadeur (Indie, pago) só entra se o Blender não der peso suficiente aos golp
 
 | Ferramenta | Uso | Custo / licença | Estado | Classe |
 | --- | --- | --- | --- | --- |
-| Audacity 4.0.2 | Cortar, normalizar, 48 kHz, variações (não usar a nuvem audio.com) | grátis | ➕ | Essencial |
+| Audacity 4.0.2 | Cortar, normalizar, 48 kHz, variações (não usar a nuvem audio.com) | grátis | ✅ instalado | Essencial |
 | ffmpeg | Conversão em lote | grátis | ✅ | Essencial |
 | Ocenaudio 3.20.4+ | Editor rápido e espectro (**nunca a 3.20.3**) | grátis | ➕ | Alternativa |
 | Reaper | Montar camadas em várias trilhas | 60 dias grátis, depois **US$ 60** | ⛔ por agora | Só com OK |
@@ -457,7 +457,7 @@ Cascadeur (Indie, pago) só entra se o Blender não der peso suficiente aos golp
 
 **De onde vem a música:**
 - biblioteca do Roblox + Scott Buckley (CC BY, dar crédito) no protótipo;
-- **compositor contratado** para os temas de chefe, da Âncora e do menu, entregues em stems (preço não verificado; contrato revisado por advogado);
+- ~~compositor contratado~~: **fora, por decisão de 30/11** (nada de contratar nem comprar). Os temas de chefe, da Âncora e do menu vêm da biblioteca do Roblox, de música com licença aberta ou de composição própria com programas grátis, sempre em stems;
 - IA só como rascunho:
   - Suno Free não é comercial, e assinar depois não dá direito ao que foi feito antes. O Pro custa US$ 10/mês.
   - Udio: não recomendado.
@@ -566,7 +566,7 @@ Pasta: `Drive-DARK\09_Cutscenes\<ID>\` (criar quando o primeiro piloto começar)
 | --- | --- | --- |
 | Agora até o protótipo | **TTS nativo do Roblox (`AudioTextToSpeech`)**, vozes pt **1001** (masculina) e **1002** (feminina), sempre com legenda | Uso básico grátis e sem envio de arquivo |
 | Animatic | **Piper** (voz pt_BR "faber", CC0) e **Chatterbox Multilingual** (MIT, com marca d'água invisível), gerados no PC | Tempo e ritmo reais, sem custo |
-| Lançamento | **Atores brasileiros** (no mínimo 1 voz masculina e 1 feminina) para narrador, entradas de chefe e NPCs principais. NPCs menores: ator, ou ElevenLabs Starter/Creator **se o Kainã autorizar** | A melhor qualidade e direção |
+| Lançamento | **Decidido em 30/11: sem atores e sem serviço pago.** Voz sintética grátis e local: Piper ou Chatterbox, testados em 30/11 (PLANO 8.2), e a escolha é do Kainã. Ninguém tem a voz clonada sem autorização | Custo zero, dentro das regras do Kainã |
 | Monstros e chefes orgânicos | Grunhidos e efeitos com sound design (seção 9) | Não precisam de fala |
 
 **Limites do TTS do Roblox:**

@@ -1,6 +1,7 @@
 # Plano de produção do DARK: análise de 29/11/2026
 
-> **Esta etapa foi só de análise.** Nada foi instalado, desinstalado, apagado, gerado, exportado, enviado, comprado ou commitado. Planilha, GDD, CLAUDE.md e código ficaram como estavam.
+> **Atualizado em 30/11/2026 com as suas respostas.** O que foi decidido, feito e testado está na **parte 16**. Nas outras partes, as notas "30/11" mostram o que mudou.
+> **Em 29/11 a etapa foi só de análise.** Nada foi instalado, desinstalado, apagado, gerado, exportado, enviado, comprado ou commitado. Planilha, GDD, CLAUDE.md e código ficaram como estavam.
 > Os preços e as regras vêm das páginas oficiais, lidas em **29/11/2026**. A lista está no fim.
 > O que já está explicado no `docs/PIPELINE_ARTE_E_MODELAGEM_DARK.md` (aqui chamado de **PIPELINE**) não foi repetido: indico a seção.
 
@@ -20,6 +21,14 @@
 - **Licença:** ✅ pode · ❌ não pode · (c) pode, com condição · ❓ não confirmado.
 
 ## Resumo em 1 minuto
+
+> **O que mudou em 30/11** (detalhes na parte 16):
+> - **2:** o teste do JangaFX está ativo desde o download (vence por volta de 29/12) e serve só para avaliar. Nada de compra.
+> - **3:** Rigify e Node Wrangler foram ligados. Nenhum outro complemento entra sem a sua autorização.
+> - **4:** os 2 agentes narrativos foram criados. Os "3 finais" viraram uma proposta pendente, fora do canon e da 1.0.
+> - **6:** o teste de voz foi feito; a escolha é sua.
+> - **7:** sem compras, a música vem da Creator Store, de licenças abertas ou de composição própria com programas grátis.
+> - **8:** as correções C1 a C5 foram feitas.
 
 1. **Não precisa recomeçar.** O DARK está em 2,8% (24 de 859 tarefas do lançamento), mas a base existe: código configurado, 94 personagens desenhados, bibliotecas grandes baixadas e 10 peças de cenário. Falta produzir em lotes, depois de provar cada rota com um piloto.
 2. **JangaFX:**
@@ -132,6 +141,11 @@ Nenhuma tarefa foi concluída hoje.
 | 26 | GD-012 e CUT-001: "Pessoa 1 / Pessoa 2" | O projeto é solo | Ajustar o texto |
 | 27 | ESTADO: o Tripo "também roda como MCP" | Não está ligado como MCP | Atualizar (a CLI basta) |
 | 28 | PIPELINE: roblox-vfx com ~250 MB | Inventário: 1,3 MB no disco | Não muda nenhuma decisão |
+
+> **30/11:**
+> - **Resolvidas:** #3 (o teste foi ativado no download), #4 (deixou de importar: nada de compra), #5, #6 e #19 (PIPELINE atualizado), #7 (Rigify e Node Wrangler ligados), #8, #10, #11 e #27 (ESTADO atualizado), #20 (as duas skills ficam até a sua decisão, depois do teste da parte 7.1), #21 (proposta em `docs/propostas/tres-finais.md`) e #28 (os ~250 MB são uma preparação que nunca foi feita aqui).
+> - **Em parte:** #9 (o ESTADO diz que os Megascans já estão baixados; falta você confirmar o EULA do Fab).
+> - **Continuam abertas:** as outras, que dependem de você ou do Studio aberto.
 
 ---
 
@@ -269,18 +283,16 @@ Flipbook é uma imagem com os quadros da animação em grade, como um gibi. O Pa
 
 ### 4.3 Teste grátis: regras do EULA (versão de 19/07/2025, item 2.4)
 
-- Dura **30 dias a partir da ativação**. Seu texto diz que começa no primeiro export; vale o EULA.
+> **30/11:** você confirmou que o teste foi ativado no download, em 29/11. Ele vence por volta de **29/12/2026**. A regra abaixo foi aprovada.
+
+- Dura **30 dias a partir da ativação**, não a partir do primeiro export.
 - Não tem limite de função. Dá para exportar durante o teste; depois que vence, não exporta mais.
 - O EULA diz que os exports do teste não podem ser usados comercialmente, a menos que uma licença seja comprada. Mas ele não define "comercial" e não diz se o que foi exportado no teste fica liberado depois da compra.
-- **Regra que proponho:**
-  - tudo o que sair do teste fica numa pasta de avaliação (por exemplo, `Drive-DARK\08_VFX\_Teste JangaFX (só avaliação)`) e nunca vai para o jogo;
-  - se você comprar, exportamos de novo.
-- **O que encontrei no PC (não confirma o teste):**
-  - o EmberGen gravou um log hoje e falou com o servidor de licença, mas o log não diz "teste ativado";
-  - o GeoGen só criou cache;
-  - a pasta do LiquiGen está vazia.
-  
-  Se você ativou o teste hoje, ele vence por volta de 29/12/2026.
+- **Regra aprovada em 30/11:**
+  - tudo o que sair do teste fica numa pasta de avaliação (por exemplo, `Drive-DARK\08_VFX\_Teste JangaFX (só avaliação)`) e nunca vai para o jogo publicado;
+  - se um resultado for aprovado, anoto antes da publicação como ele será refeito com uma ferramenta liberada (biblioteca grátis, Blender ou vfxskill);
+  - nada de compra: a licença paga fica só como alternativa futura.
+- **O que encontrei no PC em 29/11:** o EmberGen gravou um log e falou com o servidor de licença; o GeoGen só criou cache; a pasta do LiquiGen estava vazia. Isso combina com a ativação no download.
 - Não existe edição grátis. A licença educacional é sob pedido, paga e não comercial.
 
 ### 4.4 Preços (página oficial, 29/11/2026, em dólar, sem impostos)
@@ -305,6 +317,8 @@ Flipbook é uma imagem com os quadros da animação em grade, como um gibi. O Pa
 
 ### 4.5 Opções (nenhuma compra foi feita)
 
+> **Decidido em 30/11: nada de compra**, nem na Black Friday nem em outra promoção, e nenhuma assinatura. A tabela fica só como registro do que foi analisado.
+
 | Opção | Custo | A favor | Contra |
 | --- | --- | --- | --- |
 | 1. Comprar o EmberGen agora | US$ 210 | Economiza US$ 90 | Compra sem testar no Roblox |
@@ -319,6 +333,8 @@ Flipbook é uma imagem com os quadros da animação em grade, como um gibi. O Pa
 
 Nenhum dos 13 foi baixado nem instalado nesta etapa. A coluna "Roda no 5.2?" vem do manifesto da extensão: só o teste confirma que funciona.
 
+> **30/11:** você autorizou só o Rigify e o Node Wrangler, que já vêm com o Blender. Os dois foram ligados e salvos nas preferências; nada foi baixado. Os outros 11 continuam fora até você autorizar.
+
 | Add-on | Para quê no DARK | No PC | Roda no 5.2? | Repete outra coisa? | Como eu uso | Sugestão (só com seu OK) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Arch Generator | Arcos, pilares e estruturas góticas (P1) | Não baixado | Sim, pelo manifesto (mín. 5.0) | Em parte: o Geometry Nodes faz o mesmo, com mais trabalho | A/D | Instalar para o P1 |
@@ -330,8 +346,8 @@ Nenhum dos 13 foi baixado nem instalado nesta etapa. A coluna "Roda no 5.2?" vem
 | Texel Kit | Igualar a densidade de textura no kit | Não baixado | Sim, pelo manifesto | Não | A/D | Instalar para o P1 |
 | Propgon UV Trim | UV de trim sheet (muralhas e pedra) | Não baixado | Sim, pelo manifesto | Não | A/D | Instalar para o P1 |
 | AutoRemesher | Malha limpa em quadrados para os modelos do Tripo e os scans | Não baixado | Não verificado: é um programa externo + uma ponte | Em parte: o remesh nativo (QuadriFlow) | C/F | Testar no P5. Antes, ler a licença da ponte ("Other") |
-| Rigify | Esqueleto de monstros e chefes | Vem com o Blender; parece desligado | Sim (nativo) | Não | A/D | Ligar para o P5 |
-| Node Wrangler | Atalhos de nós (Ctrl+Shift+T) | Vem com o Blender; parece desligado | Sim (nativo) | Não | Ajuda você no uso à mão; eu não preciso dele | Ligar (custo zero) |
+| Rigify | Esqueleto de monstros e chefes | Vem com o Blender; **ligado em 30/11** | Sim (nativo) | Não | A/D | Feito. Usar no P5 |
+| Node Wrangler | Atalhos de nós (Ctrl+Shift+T) | Vem com o Blender; **ligado em 30/11** | Sim (nativo) | Não | Ajuda você no uso à mão; eu não preciso dele | Feito (como usar: parte 16) |
 | glTF | Importar o GLB do Tripo | Vem com o Blender; ligado | Sim | Não | A/D | Nada a fazer |
 | Material Maker | Criar materiais por nós | Não baixado. É um programa separado (MIT), não um add-on | Não se aplica | Em parte: as texturas CC0 já baixadas | F (exporta PNG) | Só se o P1 mostrar falta de material |
 
@@ -435,10 +451,21 @@ Nada é substituído: as duas ficam até o P2 mostrar qual serve ao estilo reali
 | Opção | pt-BR | Custo | Licença | Onde roda | Atenção |
 | --- | --- | --- | --- | --- | --- |
 | TTS do Roblox (`AudioTextToSpeech`) | Não confirmado: a página oficial não lista idiomas | Não informado | — | Dentro do jogo | O exemplo oficial usa as vozes "1" e "2". O PIPELINE fala em 1001/1002 e 25 por minuto (divergência) |
-| Piper | 4 vozes: cadu, faber e jeff (qualidade média), edresson (baixa) | Grátis | O programa é GPL-3.0 (o original, MIT, foi arquivado em 06/10/2025). A licença de cada voz **não foi confirmada**, nem a "faber CC0" do PIPELINE | No PC (`pip install piper-tts`) | Não confirmei se roda só no processador no Windows |
-| Chatterbox | Modelo pt-BR próprio (500M) | Grátis | MIT | No PC. A versão Nano roda no processador | O projeto foi "aposentado" em agosto/2026. Todo áudio leva uma **marca d'água inaudível (PerTh)**, sem jeito documentado de tirar. Não confirmei se cabe nos 8 GB da placa |
+| Piper | 4 vozes masculinas: cadu, faber e jeff (qualidade média), edresson (baixa) | Grátis | O programa é GPL-3.0 (o original, MIT, foi arquivado em 06/10/2025). Vozes: cadu, faber e jeff com dados CC0; edresson CC BY 4.0, que exige crédito (conferido em 30/11) | No PC (`pip install piper-tts`) | Roda só no processador no Windows (testado em 30/11) |
+| Chatterbox | Modelo pt-BR próprio (500M) | Grátis | MIT | No PC. A versão Nano roda no processador | O projeto foi "aposentado" em agosto/2026. Todo áudio leva uma **marca d'água inaudível (PerTh)**, sem jeito documentado de tirar. Cabe nos 8 GB da placa: usou 3,4 GB no pico (teste de 30/11) |
 
-**Recomendação:** no P4, gravar a mesma fala da cutscene nas vozes do Piper e no Chatterbox pt-BR, e você escolhe de ouvido. Antes de usar no jogo, confirmar a licença da voz escolhida.
+**Recomendação de 29/11:** gravar as mesmas falas nas vozes do Piper e no Chatterbox pt-BR, e você escolhe de ouvido. Foi feito em 30/11, antes do P4.
+
+**Teste de 30/11/2026.** Os áudios e todos os números estão em `C:\Users\Kanex\DARK-brutos\teste-voz-30-11\saida\`. Para ouvir e dar nota, abra o `ouvir.html`.
+
+- **Como foi feito:** 5 frases de teste (não são canon): narração, NPC cansado, chefe com raiva, sussurro com medo, e números com palavras difíceis. O Whisper transcreveu cada áudio para medir a pronúncia.
+- **Pronúncia** (palavras erradas; quanto menor, melhor): Piper faber 0%, Piper cadu 1,1%, Chatterbox 1,2%, Piper jeff 13,6% e Piper edresson 17,7%.
+- **Entonação:** cadu (10,6 semitons) e Chatterbox (10,0) variam mais; faber (8,3) é mais contido; jeff e edresson saem planos. Só o Chatterbox tem controle de emoção (`exaggeration`). O Piper é mais estável: as repetições da mesma frase quase não mudam.
+- **Peso:** o Piper roda no processador, uns 30 vezes mais rápido que a própria fala, com 326 MB de RAM. O Chatterbox usa a placa de vídeo (3,4 GB dos 8 GB) e 4,9 GB de RAM, e leva mais ou menos o tempo da fala para gerar.
+- **Formato:** WAV 16-bit mono; Piper em 22.050 Hz (edresson em 16.000 Hz) e Chatterbox em 24.000 Hz.
+- **Efeitos:** armadura e catedral funcionaram; espectro e monstro grave atrapalharam a compreensão e precisam de ajuste.
+- **Falta voz feminina:** as 4 vozes do Piper são masculinas, e o Chatterbox tem 1 voz embutida. Outra voz no Chatterbox exige um áudio de referência, só com autorização de quem fala. Candidato grátis ainda não testado: Kokoro (tem voz pt-BR feminina, licença Apache-2.0).
+- **Minha sugestão, antes de você ouvir:** Piper faber para NPCs e falas curtas (leve e limpo) e Chatterbox para narrador e chefes, onde a emoção conta. **A escolha é sua**, de ouvido. Antes de usar no jogo, conferir de novo a licença da voz escolhida.
 
 ### 8.3 Música sem compositor
 
@@ -480,33 +507,37 @@ Nada é substituído: as duas ficam até o P2 mostrar qual serve ao estilo reali
 
 ## 10. Skills e agentes
 
+> **30/11:** a tabela foi atualizada depois das correções C1 a C5 (resultado no PIPELINE §2.3).
+
 | Item | Situação |
 | --- | --- |
-| Skills no projeto | 86 em `.claude\skills`, instaladas em 29/11 por outra sessão e fora do Git. 85 são válidas. A `roblox-dev-skill` está quebrada: não tem `SKILL.md` e não carrega (correção C1) |
-| Biblioteca | 677 skills (contagem da tarde) e 81 agentes |
-| Agentes no projeto | 5 (`roblox-asset-anim`, `-map`, `-mesh`, `-sfx`, `-vfx`). Foram feitos para ser chamados por um "orquestrador" que não existe no projeto |
-| Quarentena | animate-roblox-characters, forgewright, roblox-ai-skills, roblox-dev-skill e vfxskill (PIPELINE, linha 65) |
-| Skills que mandam pedidos para fora | `roblox-3d-model` e `roblox-texture-gen` usam serviços de IA de terceiros. Não usar para asset final |
-| Catálogo | O `gerar_catalogo.py` não tem "dark" na lista de projetos (correção C3) |
-| 19 skills redundantes | O PIPELINE recomendou tirá-las do projeto (correção C4). A decisão continua sendo sua; nada foi desligado |
+| Skills no projeto | **68** em `.claude\skills`, fora do Git (C5). A `roblox-dev-skill` voltou a carregar (C1) e os SKILL.md perderam o BOM (C2) |
+| Biblioteca | 677 skills e 83 agentes (os 81 de antes + os 2 narrativos) |
+| Agentes no projeto | **7**: os 5 `roblox-asset-*` (`-anim`, `-map`, `-mesh`, `-sfx`, `-vfx`) e os 2 narrativos. Os 5 foram feitos para um "orquestrador" que não existe no projeto; manter ou tirar é decisão sua |
+| Quarentena | animate-roblox-characters, forgewright, roblox-ai-skills, roblox-dev-skill e vfxskill (PIPELINE, linha 65). O vfxskill foi testado em 30/11 (parte 7.1) |
+| Skill que manda pedidos para fora | `roblox-texture-gen` usa serviço de IA de terceiros. Não usar para asset final (a `roblox-3d-model` saiu do projeto na C4) |
+| Catálogo | O DARK entrou no `gerar_catalogo.py` (C3), que agora gera o `pacotes\dark.txt` |
+| Skills redundantes | 18 das 19 saíram do projeto e continuam na biblioteca (C4). A `roblox-vfx` fica até você decidir sobre o vfxskill |
 
-**Agentes narrativos pedidos:**
-- O "Arquiteto de Personagens" e o "Diretor Narrativo" **não existem**, nem no projeto nem na biblioteca.
-- Na biblioteca há um `fruta-roteirista`, roteirista de outro projeto. Não o li, mas pode servir de base em vez de duplicar trabalho.
-- Proposta, só com seu OK: criar os 2 na biblioteca e instalar só no DARK.
-  - **Arquiteto de Personagens:** faz a ficha de cada um dos 94 (papel, dimensão, tamanho, bloco ou orgânico, se é chefe), conferida com o GDD e sem nomes de outras franquias.
-  - **Diretor Narrativo:** cuida da bíblia narrativa, dos finais, das falas das cutscenes e da coerência com a classificação Moderada.
+**Agentes narrativos (criados em 30/11):**
+- `arquiteto-de-personagens` e `diretor-narrativo` ficam na biblioteca e foram instalados só no DARK, em `.claude\agents`.
+- Eles leem o GDD e o `docs/decisoes.md` e só gravam propostas em `docs/propostas/`. O canon só muda com o seu OK.
+  - **Arquiteto de Personagens:** a ficha de cada um dos 94 (papel, dimensão, tamanho, bloco ou orgânico, se é chefe), conferida com o GDD e sem nomes de outras franquias.
+  - **Diretor Narrativo:** bíblia narrativa, finais, falas das cutscenes e coerência com a classificação Moderada.
+- O `fruta-roteirista` da biblioteca foi conferido: é roteirista de novelinha de frutas de outro projeto e não tem relação com o DARK.
+- **Para os agentes carregarem, a sessão do Claude precisa ser reiniciada.**
 
 ### 10.1 Conferência narrativa
 
 - **94 personagens:**
-  - Não há mapa de papel e dimensão, e isso trava a narrativa e o Tripo.
+  - Não há mapa de papel e dimensão, e isso trava a narrativa e o Tripo. **30/11:** o Arquiteto de Personagens pode propor o mapa, que só vale com o seu OK.
   - A planilha ainda usa os nomes antigos dos chefes: Cavaleiro Caído, Guardião da Floresta Podre, Lorde Carniceiro, Rei Caído das Ruínas.
 - **Companheiros:** só quando a história justificar. Pets e invocações não vão para todo mundo. O PER-094 Gato Preto e o PER-095 Cachorro Lobo (com as animações ANI-082/083) não têm papel nos documentos que li.
 - **Ajuda de NPC:** vale em 4 dos 8 chefes do lançamento, e os 2 chefes finais não têm ajuda. Quais são os 4 ainda está em aberto (GDD §13).
 - **Classificação Moderada:** confirmada (decisões e GDD).
 - **Finais:**
-  - "3 finais" não aparece em nenhum documento.
+  - **30/11:** os "3 finais" são uma ideia nova, registrada como proposta em `docs/propostas/tres-finais.md`, fora do canon e da 1.0. Em qual atualização entram, quem decide é você.
+  - Até 29/11, "3 finais" não aparecia em nenhum documento.
   - Os Marcos falam em "final", no singular, só na Atualização 3.
   - O final da 1.0 não está definido.
   - A NG+ está no lançamento pelo GDD, mas na Atualização 3 pelos Marcos.
@@ -519,6 +550,8 @@ Nada é substituído: as duas ficam até o P2 mostrar qual serve ao estilo reali
 ## 11. Custos e aquisições
 
 Antes de qualquer compra, conferi as bibliotecas: 579 texturas de VFX, 382 sons, 455 animações, 183 modelos e 94 artes. Os preços são os oficiais de 29/11/2026, em dólar e sem impostos. O câmbio e o IOF do cartão somam por cima.
+
+> **Decidido em 30/11: nenhuma compra**, assinatura ou crédito, nem em promoção. A tabela fica só como lista de alternativas futuras; nada dela será comprado sem um novo OK seu.
 
 | Categoria | Item | Preço | Por quê e quando |
 | --- | --- | --- | --- |
@@ -571,12 +604,12 @@ Antes de qualquer compra, conferi as bibliotecas: 579 texturas de VFX, 382 sons,
   - **O que acontece:** o `wally.toml` aponta o índice oficial (`UpliftGames/wally-index`), mas o `wally.lock` diz `registry = "test"`.
   - **Por quê:** o Wally 0.3.2 escreve sempre "test" quando gera o lock (função `from_resolve`, no `lockfile.rs`). A instalação não usa esse campo: ela lê o registro de cada pacote.
   - **Conclusão:** **inofensivo, não precisa corrigir.** Não li todo o código do Wally (`resolution.rs` e a pasta `commands/`) e não achei issue sobre isso no GitHub.
-- **C1 a C5 (PIPELINE §2.3), todas esperando seu OK:**
-  - C1: consertar a `roblox-dev-skill`;
-  - C2: tirar o BOM (marca invisível no começo do arquivo) dos SKILL.md;
-  - C3: pôr "dark" no `gerar_catalogo.py`;
-  - C4: tirar do projeto as 19 skills redundantes;
-  - C5: decidir entre Git ou `.gitignore` para `.claude\skills` e `.claude\agents`.
+- **C1 a C5 (PIPELINE §2.3): feitas em 30/11**, com backup em `C:\Users\Kanex\DARK-brutos\backups\`:
+  - C1: a `roblox-dev-skill` voltou a carregar;
+  - C2: 145 SKILL.md sem o BOM (marca invisível no começo do arquivo);
+  - C3: "dark" entrou no `gerar_catalogo.py`;
+  - C4: 18 das 19 skills redundantes saíram do projeto (86 → 68); a `roblox-vfx` fica até a decisão sobre o vfxskill;
+  - C5: `.claude\skills` e `.claude\agents` foram para o `.gitignore`; a biblioteca é a fonte.
 - Remover o conector órfão de `OneDrive\Desktop\DARK`.
 - Antes de apagar o mundo de teste (já autorizado em 28/11), exportar o `.rbxm` para `99_Arquivo`.
 - **Sincronização do Drive pendente:**
@@ -586,8 +619,10 @@ Antes de qualquer compra, conferi as bibliotecas: 579 texturas de VFX, 382 sons,
 
 ### 13.2 Registros para atualizar (com seu OK)
 
-- **ESTADO:**
-  - skills: de 6 para 86;
+> **30/11:** o ESTADO e as linhas do PIPELINE marcadas abaixo foram atualizados. GDD e Marcos não foram mexidos: as datas e a NG+ são decisões suas.
+
+- **ESTADO (atualizado em 30/11):**
+  - skills: de 6 para 68 (eram 86 antes da C4);
   - Megascans: já baixados;
   - Cell Fracture: virou extensão;
   - Tripo: não está ligado como MCP;
@@ -601,14 +636,23 @@ Antes de qualquer compra, conferi as bibliotecas: 579 texturas de VFX, 382 sons,
 - **GDD e Marcos:**
   - datas (26/07/2027 e beta em 12/07) × "sem prazo";
   - NG+ no lançamento × Atualização 3.
-- **PIPELINE:**
-  - EmberGen "não instalar";
-  - Audacity "não temos";
-  - verba de atores e compositor;
-  - vfxskill "no lugar";
-  - TTS 1001/1002.
+- **PIPELINE (atualizado em 30/11, menos o TTS):**
+  - EmberGen "não instalar" → instalado, em teste, só para avaliar;
+  - Audacity "não temos" → instalado;
+  - verba de atores e compositor → fora (nada de contratar);
+  - vfxskill "no lugar" → testado; a troca é decisão sua;
+  - TTS 1001/1002: falta testar se o TTS do Roblox fala pt-BR.
 
 ### 13.3 O que não consegui confirmar
+
+> **Confirmado em 30/11:**
+> - o teste do JangaFX foi ativado no download (você confirmou);
+> - o Rigify e o Node Wrangler estavam desligados e agora estão ligados;
+> - as vozes do Piper: cadu, faber e jeff com dados CC0, edresson CC BY 4.0; o Piper roda só no processador no Windows;
+> - o Chatterbox cabe na placa de 8 GB (3,4 GB no pico);
+> - a `roblox-vfx` ocupa 1,3 MB; os ~250 MB são uma preparação que ela pede e que nunca foi feita aqui.
+>
+> O resto da lista continua sem confirmação.
 
 **JangaFX**
 - Se o teste foi ativado.
@@ -647,7 +691,7 @@ Antes de qualquer compra, conferi as bibliotecas: 579 texturas de VFX, 382 sons,
   - termo "Oco" (GD-013/015);
   - quais 4 chefes têm ajuda;
   - montarias e raça monstro;
-  - calendário de eventos;
+  - calendário de eventos (o modelo foi aprovado em 30/11; falta o calendário em si);
   - GD-047 e POS-027.
 - **Outras:** Sonniss, EULA do Fab, ID verificada da conta, aparência dos "Rios de Sangue" e Vazio Coroado.
 - O resto está no PIPELINE §16.
@@ -660,9 +704,9 @@ O escopo do Reino Cinzento não muda: o plano só coloca em ordem as tarefas que
 
 ### Etapa 0: preparar (sem custo)
 
-1. Receber suas respostas da parte 15.
-2. Fazer as correções C1 a C5 e atualizar os registros, com seu OK.
-3. Fazer o mapa dos 94 personagens: papel, dimensão, tamanho, bloco ou orgânico, chefe ou não.
+1. Receber suas respostas da parte 15. **Feito em 30/11.**
+2. Fazer as correções C1 a C5 e atualizar os registros, com seu OK. **Feito em 30/11** (parte 16).
+3. Fazer o mapa dos 94 personagens: papel, dimensão, tamanho, bloco ou orgânico, chefe ou não. O Arquiteto de Personagens pode fazer a proposta, e o mapa só vale com o seu OK.
 4. Fazer o backup `.rbxm` do mundo atual em `99_Arquivo`. Depois, apagar e refazer.
 
 ### Etapa 1: pilotos (provar cada rota com uma peça)
@@ -671,12 +715,12 @@ O escopo do Reino Cinzento não muda: o plano só coloca em ordem as tarefas que
 | --- | --- | --- | --- | --- |
 | P1 | Arco gótico + muralha com o material MAT_PedraAntiga | MUN-001, MUN-009 | Passa na revisão (triângulos, textura 1024) e fica realista no Studio | 0 |
 | P2 | "Golpe Descendente de Cinzas": animação, VFX e som juntos | ANI-008, VFX-001, SOM-001 | Os marcadores disparam o rastro, o impacto e o som, e o servidor decide o dano | 0 |
-| P3 | EmberGen (teste, só avaliação): flipbook de cinza e brasa | VFX-001 | Sai um flipbook de 1024 melhor que os das bibliotecas grátis | 0 (decide a compra) |
-| P4 | Cutscene "Chegada ao Reino Cinzento" (≈22–23 s) + teste de voz | CUT-001, 002, 003, 010, 011 | Roda no PC e no celular, e dá para pular | 0 |
+| P3 | Flipbook de cinza, brasa e fumaça: EmberGen (teste, só avaliação) × vfxskill × bibliotecas grátis × Blender (`bx-vfx-fx`) | VFX-001 | A comparação em 1024 no celular mostra qual rota liberada entrega o efeito. Se o EmberGen vencer, fica anotado como refazer com ferramenta liberada antes de publicar | 0 (só avaliação; nada de compra) |
+| P4 | Cutscene "Chegada ao Reino Cinzento" (≈22–23 s) com a voz escolhida (teste feito em 30/11, parte 8.2) | CUT-001, 002, 003, 010, 011 | Roda no PC e no celular, e dá para pular | 0 |
 | P5 | Um personagem que já está no site do Tripo, levado até o Studio | PER-004 | Fica animado no Studio, no tamanho certo, sem gerar de novo | 0 |
-| P6 | Relevo: GeoGen (teste) × heightmap do Blender | MUN-009, MUN-010 | O relevo fica bom no Terrain do Roblox | 0 |
+| P6 | Relevo: GeoGen (teste, só avaliação) × heightmap do Blender | MUN-009, MUN-010 | O relevo fica bom no Terrain do Roblox, feito com ferramenta liberada | 0 (só avaliação; nada de compra) |
 
-O P3 e o P6 só começam com seu OK para exportar no teste do JangaFX.
+**Autorizado em 30/11:** o P3 e o P6 podem usar o teste do JangaFX (EmberGen, LiquiGen, IlluGen e GeoGen) quando ajudar de verdade, só para avaliar. O que sair dele fica na pasta de avaliação e nunca vai para o jogo publicado (parte 4.3).
 
 ### Etapa 2: fatia vertical (Marco 2)
 
@@ -695,28 +739,28 @@ Juntar os pilotos numa área pequena: um inimigo com IA, o 1º chefe com 2 fases
 - **Personagens:** em lotes por tamanho, só depois do mapa dos 94. Os chefes só ganham nome novo depois do mapa.
 - **Cada lote:** dry-run → seu OK → gerar → revisar → integrar → testar no DEV.
 
-### Eventos
+### Eventos (modelo aprovado em 30/11)
 
 - **No lançamento:** Lua Vermelha (já está no GDD) + 1 atividade rotativa.
-- **Depois:** 1 evento principal por mês + Lua Vermelha + 2 ou 3 atividades rotativas.
+- **Depois:** 1 evento principal por mês + 2 ou 3 atividades menores em rotação.
+- **Reaproveitáveis:** os eventos voltam em outros meses, com ajustes.
+- **Lua Vermelha:** evento especial.
+- **Recompensas equilibradas:** nada de poder que desequilibre o jogo, e o que for exclusivo volta depois (na rotação ou por outro caminho), para quem chegar tarde.
+- O evento é sempre opcional e nunca trava a história.
 - **Ligar e desligar sem atualizar o jogo:** ConfigService (skill `rbx-configs-experimentation` do Studio).
-- **Regras:**
-  - o evento é sempre opcional e nunca trava a história;
-  - toda recompensa volta depois (na rotação ou por outro caminho), para quem chegar tarde.
+- **Ainda aberto:** o calendário (quais eventos e em que meses), que está nas decisões do GDD §13.
 
-### Estrutura do mundo: "4 mundos básicos + 1 central" × as 5 dimensões do GDD
+### Estrutura do mundo (decidido em 30/11: opção C)
 
-| Opção | Como fica |
-| --- | --- |
-| A | Manter as 5 dimensões em sequência, como no GDD |
-| B | Criar um mundo central de verdade, que liga os outros 4 |
-| **C (recomendo)** | As duas ideias já se encaixam. As 4 primeiras dimensões são os "mundos básicos", e o Trono Partido (a 5ª, na Atualização 3) é o "mundo central" da história. No dia a dia, o centro prático é a Aldeia com a rede de Âncoras. O escopo da 1.0 não muda |
-
-Você decide.
+- Fica a estrutura aprovada no GDD: as 5 dimensões, com o escopo da 1.0 sem mudança (Reino Cinzento e Terras Congeladas).
+- A ideia de "4 mundos básicos + 1 central" **não** altera essa estrutura.
+- Qualquer ideia diferente fica como proposta separada, em `docs/propostas/`.
 
 ---
 
 ## 15. Perguntas (só o que depende de você)
+
+> **Todas respondidas em 30/11/2026.** As respostas e o que foi feito estão na parte 16.
 
 1. **Urgente, porque a Black Friday acaba em 30/11:** você ativou o teste do JangaFX? Posso usá-lo no P3 e no P6, só para avaliação?
 2. Quer comprar algo na Black Friday? Recomendo que não.
@@ -734,6 +778,48 @@ Você decide.
     - Outra ferramenta.
 
 As perguntas antigas continuam no PIPELINE §16.
+
+---
+
+## 16. Respostas de 30/11/2026 e o que foi feito
+
+Suas respostas valem como decisão e estão em `docs/decisoes.md`. Nada foi comprado, publicado ou gerado com crédito, e nenhum DataStore foi tocado. O trabalho do Reino Cinzento ficou como estava.
+
+| # | Assunto | Sua resposta | O que foi feito | Situação |
+| --- | --- | --- | --- | --- |
+| 1 | JangaFX | O teste foi ativado no download. Usar no P3 e no P6 quando ajudar, só para avaliar | Regra registrada (parte 4.3): pasta de avaliação, nunca no jogo publicado, e a troca anotada antes de publicar | Pronto para o P3 e o P6. Vence por volta de 29/12/2026 |
+| 2 | Compras | Nada, em nenhuma promoção. Nenhuma assinatura e nenhum crédito | Registrado nas partes 4.5 e 11. Ferramenta paga só aparece como alternativa futura | Decidido |
+| 3 | Estrutura do mundo | Opção C: fica a estrutura do GDD, e o escopo da 1.0 não muda | Registrado na parte 14. O GDD não foi mexido | Decidido |
+| 4 | Três finais | Ideia nova: proposta pendente, fora do canon | `docs/propostas/tres-finais.md`: 4 formas de fazer e 3 momentos possíveis, com o impacto de cada um | Espera a sua escolha |
+| 5 | Eventos | Modelo aprovado | Registrado na parte 14 | Decidido. Falta o calendário |
+| 6 | Agentes narrativos | Criar os 2, sem poder mudar o canon | Criados na biblioteca e instalados só no DARK (parte 10) | Feito. Reinicie a sessão para carregar |
+| 7 | Blender | Ligar Rigify e Node Wrangler; nada externo | Os 2 ligados e salvos nas preferências. Nada foi baixado | Feito |
+| 8 | vfxskill | Avaliar isolado, sem enviar nada | Teste com 4 texturas do Reino Cinzento (parte 7.1) | Feito. A troca é decisão sua |
+| 9 | Voz | Testar Piper e Chatterbox, sem serviço pago e sem clonar voz | Teste com 5 falas e 5 vozes (parte 8.2) | Feito. A escolha é sua |
+| 10 | C1 a C5, planilha e Drive | Só as correções autorizadas; planilha com backup e mescla; depois, sincronizar | C1 a C5 feitas (PIPELINE §2.3); ESTADO e PIPELINE atualizados; planilha e Drive na parte 13.1 | Em andamento |
+| 11 | Arte dos monstros | ChatGPT → Tripo; Krita e Higgsfield opcionais | Passo a passo em `docs/pipeline-3d.md`: análise da imagem, preparo e dry-run antes de gastar crédito | Espera a 1ª imagem |
+
+### Como usar o Rigify e o Node Wrangler
+
+- **Rigify** (esqueleto dos monstros e chefes orgânicos; jogador e humanos continuam no R15):
+  1. Add → Armature → escolher um metarig (humano, quadrúpede, lobo, pássaro e outros).
+  2. Encaixar os ossos no corpo do modelo.
+  3. Na aba da Armature, clicar em Generate Rig.
+  4. Exportar só os ossos DEF, com no máximo 4 ossos por vértice (`docs/pipeline-3d.md`).
+- **Node Wrangler** (materiais):
+  - Ctrl+Shift+T no Principled BSDF: escolhe os mapas PBR (cor, normal, aspereza, metal) e liga tudo de uma vez.
+  - Ctrl+Shift+clique num nó: mostra só aquele nó na tela, para conferir um mapa.
+
+### O que ainda depende de você
+
+1. **vfxskill:** instalar no DARK (sem o `upload.mjs`) e tirar a `roblox-vfx`, que continua guardada na biblioteca?
+2. **Os 5 agentes `roblox-asset-*`:** manter ou tirar do projeto? Eles esperam um "orquestrador" que não existe aqui.
+3. **Voz:** qual voz (parte 8.2), e de onde vem a voz feminina: o Kokoro (grátis, ainda não testado) ou um áudio de referência de alguém que autorize?
+4. **Três finais:** manter a ideia? Qual forma e em que momento?
+5. **`scenario-blender-expert`:** trocar a cópia do projeto (18/11) pela da biblioteca (29/11)?
+6. **Mapa dos 94:** posso pedir a proposta ao Arquiteto de Personagens?
+7. **1ª imagem de monstro do ChatGPT:** quando chegar, faço a análise, o preparo e o dry-run, e mostro os créditos antes de gerar.
+8. **As antigas:** datas do GDD × sem prazo, NG+ no lançamento × Atualização 3, EULA do Fab, `Maw J Laygo.fbx`, conector órfão e o resto da parte 13.4 e do PIPELINE §16.
 
 ---
 
