@@ -31,4 +31,4 @@
 ## Pendências
 
 - Técnicas (skills, agentes, ferramentas): o Claude decide; não perguntar ao Kainã.
-- Do Kainã, só quando chegar a hora: ouvir as vozes (`DARK-brutos	este-voz-30-11\saida\ouvir.html`), NG+ (talvez) e a 1ª imagem de monstro do ChatGPT.
+- Do Kainã, só quando chegar a hora: ouvir as vozes (`DARK-brutos\teste-voz-30-11\saida\ouvir.html`), NG+ (talvez) e a 1ª imagem de monstro do ChatGPT.
