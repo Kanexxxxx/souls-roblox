@@ -1,4 +1,4 @@
-# Passagem — 30/11/2026 (noite: Reino Cinzento, levantamento feito)
+# Passagem — 30/11/2026 (Reino Cinzento: backup feito, testando texturas)
 
 ## Feito hoje
 
@@ -14,13 +14,12 @@
 
 ## Onde parou
 
-- O resumo do levantamento foi mostrado ao Kainã. Falta o OK dele para a **Etapa 0** (backup) e para desenhar a planta.
+- **Etapa 0 feita:** versão 41 do place e dois `.rbxm` conferidos com o Lune em `Drive-DARK\99_Arquivo (versões antigas)\Mundo de teste ReinoCinzento (30-11-2026, antes de refazer)`. O `LEIA-ME.txt` de lá explica como restaurar.
+- O Kainã mandou seguir modelando. As CEN ficam, mas com textura escura no lugar do bege, e começou o teste lado a lado das ferramentas de textura.
 
 ## Próximo passo (ordem do prompt; cada etapa só com OK)
 
-1. Etapa 0, o backup:
-   - versão do place na nuvem (`save_place`);
-   - `.rbxm` do mundo e do terreno em `Drive-DARK\99_Arquivo`, gerado pelo Luau na nuvem com SerializationService e conferido com o Lune.
+1. Teste de textura nas CEN, comparando o Blender com PBR, o `generate_texture` e o MaterialVariant. Depois mostrar ao Kainã.
 2. Planta vista de cima, em 24.000 × 24.000 studs (MUN-008). As propostas dos agentes entram quando o Kainã mandar retomá-los.
 3. Relevo P6 e limites do mapa (MUN-009 e MUN-010):
    - mapa de altura em 2×2 pedaços, porque cada importação vai até 16.384 studs;
@@ -36,5 +35,5 @@
 
 ## Pendências
 
-- As técnicas o Claude decide. Do Kainã: OK da Etapa 0 e da planta, e o ModelStreamingBehavior. Quando chegar a hora: as vozes, o NG+ e a 1ª imagem de monstro.
+- As técnicas o Claude decide. Do Kainã: OK da planta, e o ModelStreamingBehavior. Quando chegar a hora: as vozes, o NG+ e a 1ª imagem de monstro.
 - Ainda de antes: a linha do CLAUDE.md em "Leia sob demanda" não foi aplicada, porque o conteúdo não foi achado.

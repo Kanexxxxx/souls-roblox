@@ -37,7 +37,8 @@ Para atualizar: rode o cálculo com `py` + openpyxl (agrupando por coluna B = Á
 - **Mapa:** a tentativa de 27/11, feita no Antigravity, ficou genérica: blocos e formas feitas por código.
   - As tarefas MUN-009, MUN-010 e MUN-012 foram **reabertas**.
   - Refazer com terreno esculpido, Megascans e modelos gerados a partir da arte (veja `docs/fontes-de-assets.md`).
-  - Raio-X de 28/11: o mundo publicado é teste (props repetidos em simetria, terreno 62% rocha, Neon como luz). O Kainã autorizou **apagar e refazer**; falta abrir o Studio em modo edição e exportar o `.rbxm` de backup antes.
+  - Raio-X de 28/11: o mundo publicado é teste (props repetidos em simetria, terreno 62% rocha, Neon como luz). O Kainã autorizou **apagar e refazer**.
+  - **Backup feito em 30/11 (Etapa 0):** versão 41 do place e dois `.rbxm` conferidos com o Lune (mundo, terreno, luz e materiais; e as bibliotecas). Estão em `99_Arquivo (versões antigas)\Mundo de teste ReinoCinzento (30-11-2026, antes de refazer)`, com um `LEIA-ME.txt` que explica como restaurar.
   - **Levantamento de 30/11** (Studio em edição):
     - O mundo atual mede ≈ 2.050 × 2.050 studs, ou ≈ 2 min andando reto.
     - Tem 2.451 pedras Poly Haven repetidas, e as ruínas ficam num canto pequeno (300 × 241 studs).
