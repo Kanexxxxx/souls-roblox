@@ -612,10 +612,21 @@ Antes de qualquer compra, conferi as bibliotecas: 579 texturas de VFX, 382 sons,
   - C5: `.claude\skills` e `.claude\agents` foram para o `.gitignore`; a biblioteca é a fonte.
 - Remover o conector órfão de `OneDrive\Desktop\DARK`.
 - Antes de apagar o mundo de teste (já autorizado em 28/11), exportar o `.rbxm` para `99_Arquivo`.
-- **Sincronização do Drive pendente:**
-  - a planilha em `Drive-DARK` (29/11, 16:17, com as notas da manhã) é mais nova que a do `H:` (28/11, 21:19);
-  - não rodei o `tools\sincronizar-drive.ps1`, porque ele grava no Drive e aplica os movimentos de pasta anotados, e esta etapa era só leitura;
-  - com seu OK: rodar com `-Simular`, conferir e depois rodar sem `-Simular`.
+- **Planilha e Drive: feitos em 30/11.**
+  - Backup das duas versões em `C:\Users\Kanex\DARK-brutos\backups\planilha-30-11\` (`local.xlsx` e `drive.xlsx`).
+  - A comparação célula a célula das 8 abas achou só 4 diferenças, todas na coluna Observações da aba Tarefas (ANI-008, VFX-001, SOM-001 e CUT-001):
+    - a versão local tinha as notas de 29/11;
+    - a do Drive estava vazia ou tinha o mesmo texto, só que sem o final.
+  - Não havia conflito: a versão local continha tudo o que estava no Drive e virou a versão mesclada.
+  - Registrado na planilha:
+    - AMB-009 Feito (Tripo pelo site Pro, sem assinatura nova);
+    - SOM-001 e GD-084 em andamento;
+    - notas em PER-001, VFX-001, AMB-011 e SIS-133.
+    - Progresso: 2,9% (25 de 859).
+  - Sincronização: primeiro a simulação (`-Simular`), conferida, depois a cópia de verdade.
+    - Subiram 657 arquivos (≈957 MB): a biblioteca Megascans e Poly Haven, as conversões do Reino Cinzento, as animações Motifect, 4 scripts e a planilha.
+    - Nada foi apagado no Drive, não havia mudança de pasta pendente e não houve falha.
+    - A planilha no `H:` ficou idêntica à local.
 
 ### 13.2 Registros para atualizar (com seu OK)
 
@@ -627,7 +638,7 @@ Antes de qualquer compra, conferi as bibliotecas: 579 texturas de VFX, 382 sons,
   - Cell Fracture: virou extensão;
   - Tripo: não está ligado como MCP;
   - Audacity e JangaFX: instalados.
-- **Planilha:**
+- **Planilha (continuam abertos: dependem do mapa dos 94 ou de decisão sua):**
   - aba Ferramentas (diz que faltam a chave, o Grupo e as bibliotecas);
   - nomes antigos;
   - tarefas fora do escopo do GDD no lançamento (VFX-020, GD-040, CUT-046);
@@ -796,7 +807,7 @@ Suas respostas valem como decisão e estão em `docs/decisoes.md`. Nada foi comp
 | 7 | Blender | Ligar Rigify e Node Wrangler; nada externo | Os 2 ligados e salvos nas preferências. Nada foi baixado | Feito |
 | 8 | vfxskill | Avaliar isolado, sem enviar nada | Teste com 4 texturas do Reino Cinzento (parte 7.1) | Feito. A troca é decisão sua |
 | 9 | Voz | Testar Piper e Chatterbox, sem serviço pago e sem clonar voz | Teste com 5 falas e 5 vozes (parte 8.2) | Feito. A escolha é sua |
-| 10 | C1 a C5, planilha e Drive | Só as correções autorizadas; planilha com backup e mescla; depois, sincronizar | C1 a C5 feitas (PIPELINE §2.3); ESTADO e PIPELINE atualizados; planilha e Drive na parte 13.1 | Em andamento |
+| 10 | C1 a C5, planilha e Drive | Só as correções autorizadas; planilha com backup e mescla; depois, sincronizar | C1 a C5 feitas (PIPELINE §2.3); ESTADO e PIPELINE atualizados; planilha com backup e mescla, sem conflito; Drive sincronizado sem apagar nada (parte 13.1) | Feito |
 | 11 | Arte dos monstros | ChatGPT → Tripo; Krita e Higgsfield opcionais | Passo a passo em `docs/pipeline-3d.md`: análise da imagem, preparo e dry-run antes de gastar crédito | Espera a 1ª imagem |
 
 ### Como usar o Rigify e o Node Wrangler

@@ -9,22 +9,24 @@ O cálculo vem da aba Tarefas da planilha `Drive-DARK\00_Gestão\Checklist Mestr
 - Conta só as tarefas do escopo **Lançamento 1.0** (859). Há mais 688 de pós-lançamento.
 - % = tarefas **Feitas** ÷ total da área. "Em andamento" não entra na conta.
 
-**Geral: 2,8%** (24 de 859 feitas, 50 em andamento)
+**Geral: 2,9%** (25 de 859 feitas, 52 em andamento; recalculado em 30/11)
 
 | Área | Feitas / Total | % | Em andamento |
 | --- | --- | --- | --- |
-| Ambiente (ferramentas instaladas) | 8 / 13 | 62% | 2 |
-| Game Design e História | 7 / 69 | 10% | 1 |
+| Ambiente (ferramentas instaladas) | 9 / 13 | 69% | 2 |
+| Game Design e História | 7 / 69 | 10% | 2 |
 | Mundo e Cenários | 3 / 56 | 5% | 10 |
 | Sistemas de Programação | 4 / 104 | 4% | 1 |
 | VFX e Iluminação | 1 / 44 | 2% | 1 |
 | Personagens | 1 / 52 | 2% | 34 (artes conceituais) |
-| Chefes, Armas, Itens, Interface, Animação, Som, Testes, Cutscenes, Marketing | 0 | 0% | — |
+| Som e Música | 0 / 39 | 0% | 1 |
+| Lançamento e Marketing | 0 / 23 | 0% | 1 |
+| Chefes, Armas, Itens, Interface, Animação, Testes, Cutscenes | 0 | 0% | — |
 
 | Fase (em ordem, sem datas) | % |
 | --- | --- |
-| 1 · Fundação | 19% (20 de 103) |
-| 2 · Fatia Vertical | 3% |
+| 1 · Fundação | 20% (21 de 103) |
+| 2 · Fatia Vertical | 3% (4 de 123) |
 | 3 · Reino Cinzento · 4 · Terras Congeladas · 5 · Polimento | 0% |
 
 Para atualizar: rode o cálculo com `py` + openpyxl (agrupando por coluna B = Área) e troque os números acima.
