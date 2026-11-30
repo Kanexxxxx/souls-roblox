@@ -385,6 +385,22 @@ Nenhum dos 13 foi baixado nem instalado nesta etapa. A coluna "Roda no 5.2?" vem
 
 Nada é substituído: as duas ficam até o P2 mostrar qual serve ao estilo realista.
 
+**Teste isolado em 30/11/2026** (detalhes em `C:\Users\Kanex\DARK-brutos\teste-vfxskill-30-11\RESULTADO.md`):
+
+- **Como foi feito:** o vfxskill desenhou 4 texturas do Reino Cinzento no Blender em segundo plano, sem o Studio e sem enviar nada. As preferências do Blender e a quarentena ficaram idênticas (hash conferido). O `upload.mjs` e o `preview`, que grava na pasta do Studio, ficaram de fora.
+- **Resultado:**
+  - a poeira de cinza (impacto e Âncora) e a brasa ficaram boas;
+  - o floco de cinza funciona, mas pede bordas mais quebradas;
+  - a fumaça do Vazio saiu com cara de anime e **não serve**.
+  - A checagem da skill passou nas 3 folhas e devolveu os ajustes da `ParticleEmitter`.
+- **Comparação:**
+  - a `roblox-vfx` tem 1.301 linhas (uns 20 mil tokens a cada uso), é voltada a anime e pede 250 MB de preparação que nunca foi feita aqui;
+  - o vfxskill tem 89 linhas e não pede preparação.
+- **Recomendação:**
+  - usar o vfxskill para efeitos "desenhados" (cinza, brasa, poeira, faísca, runa, rastro de arma);
+  - para fumaça e fogo realistas, usar folha renderizada: Blender com `bx-vfx-fx`, ou o EmberGen em teste, só para comparar.
+- **Decisão sua:** instalar o vfxskill (sem o `upload.mjs`) e tirar a `roblox-vfx` do projeto. Ela continua guardada na biblioteca.
+
 ### 7.2 Peças do Roblox e desempenho no celular
 
 - **`ParticleEmitter` com flipbook:** fumaça, cinza, faísca e poeira.

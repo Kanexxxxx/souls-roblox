@@ -59,3 +59,38 @@ Prioridade do Kainã: **textura com detalhe em todo canto** (referência: Elden 
 - O original do Tripo fica guardado sem alteração em `_Gerados Tripo`. Trabalhe sempre numa cópia.
 - **Melhorar um modelo que já está no jogo:** `tools\enviar-asset.ps1 -Arquivo … -AtualizarId <id>` (só .fbx). O ID continua o mesmo e entra uma nova versão (testado).
 - **Conferir as texturas que o Roblox gerou:** pelo MCP do Studio no modo Edit, com `AssetService:CreateEditableImageAsync(Content.fromAssetId(id))`. A chave Open Cloud não tem permissão para baixar assets.
+
+## Monstros orgânicos e chefes: da imagem ao Roblox (aprovado em 30/11/2026)
+
+O caminho é: **imagem conceitual do ChatGPT → preparo da referência → Tripo → GLB original → limpeza no Blender → FBX → Roblox Studio.**
+
+- Krita e Higgsfield são opcionais.
+- Jogador e humanos (em bloco, estilo B) não passam por aqui: usam o corpo R15.
+
+1. **Original.** Baixe o PNG do ChatGPT (nunca um print) e guarde na pasta da arte sem nenhuma edição.
+2. **Análise, antes de qualquer gasto.** Anote o resultado como "apta", "apta com preparo" ou "não apta", com o motivo. Confira:
+   - **A imagem:**
+     - uma criatura só, inteira, nada cortado na borda;
+     - sem cenário, texto ou marca d'água;
+     - fundo liso e luz sem sombra dura escondendo detalhe;
+     - 1024 px ou mais no lado maior de cada vista.
+   - **A pose e as vistas:**
+     - pose neutra: bípede em A ou T, pés no chão, asas e cauda sem cruzar o corpo (por causa do Rigify);
+     - as vistas batem entre si em proporção e detalhe.
+   - **Partes finas** (corrente, véu, cabelo, fumaça, chama) saem mal no Tripo. Anote para fazer no Blender ou como VFX.
+   - **Classificação Moderada e PI:** sem sangue realista, nada sensual, nada de outra franquia.
+3. **Preparo.** Trabalhe em cópias, em `Drive-DARK\03_Modelos_3D\_Preparo Tripo\<NN_nome>\`, em PNG quadrado com fundo limpo.
+   - Uma folha com 4 vistas lado a lado vira 4 arquivos, com os nomes que o Tripo entende: `front.png`, `back.png`, `left.png` e `right.png`. Sem esses nomes, ele lê na ordem frente, esquerda, costas, direita.
+   - No primeiro piloto, confira se a "DIREITA" da arte é o `right` do Tripo.
+4. **Parâmetros (padrão):** `tripo make front.png left.png back.png right.png --model tripo-v3.1 --param pbr=true --param texture_quality=detailed -o "<_Gerados Tripo>\<NN_nome>"`.
+   - Sem `--then`: o rig sai do Rigify, no Blender, e o `convert:fbx` não é usado.
+5. **Simulação.** Rode o mesmo comando com `--dry-run --json`. Ele não envia a imagem, não cria tarefa e não gasta crédito.
+   - Mostre ao Kainã o modelo, os parâmetros, `generation_credits_estimate`, os avisos (`warnings`) e os erros.
+   - O que vier em `--then` não entra na estimativa, e isso **não** quer dizer custo zero.
+6. **Esperar o OK por escrito para aquele lote.** Antes, `tripo balance`. Depois de gerar, anote o gasto real (`credits_consumed`).
+7. **GLB original intocado** em `03_Modelos_3D\_Gerados Tripo\<NN_nome>\`. Trabalhe numa cópia.
+8. **Blender:**
+   - limpeza: peças soltas, normais, 1 m = 1 stud, frente em −Y, pés em Z = 0;
+   - peças e texturas de 1024, assadas como na seção acima;
+   - **Rigify**, só para monstros e chefes: exportar só os ossos DEF, com no máximo 4 ossos por vértice.
+9. **FBX → Roblox:** preset "Roblox DARK - Modelo" e `tools\enviar-asset.ps1`, que publica no Grupo. **Só com a autorização do Kainã:** publicar asset é permanente e passa por moderação.

@@ -48,6 +48,9 @@
 Hardware: RTX 4060 8 GB, Ryzen 7 5700X, 16 GB de RAM, Windows 11. Esse é o limite para IA local: modelos que pedem 24 GB ou Linux estão fora.
 
 ### 2.2 Skills e agentes
+
+> **Situação em 30/11/2026:** depois das correções da seção 2.3, o projeto tem **68 skills**, todas com SKILL.md válido e em UTF-8 limpo, e o CATALOGO mostra o DARK. Tem também **7 agentes**: os 5 `roblox-asset-*` e os novos `arquiteto-de-personagens` e `diretor-narrativo` (só leem o canon e gravam propostas em `docs/propostas/`). As pastas `.claude\skills` e `.claude\agents` saíram do Git. O texto abaixo é a auditoria de 29/11.
+
 - **Caminho real do projeto:** `C:\Users\Kanex\dark`. A pasta `OneDrive\Desktop\DARK` citada num prompt antigo **não existe**.
 - **Contagens:**
   - 605 = biblioteca central (`C:\Users\Kanex\Skills-Biblioteca\skills`).
@@ -64,14 +67,18 @@ Hardware: RTX 4060 8 GB, Ryzen 7 5700X, 16 GB de RAM, Windows 11. Esse é o limi
 - **`gerar_catalogo.py`:** o dicionário PROJETOS não tem "dark". O `pacotes\dark.txt` foi escrito à mão e o CATALOGO não mostra o DARK.
 - **Quarentena:** `C:\Users\Kanex\DARK-brutos\quarentena-ferramentas\roblox\` guarda cópias rasas (só leitura) de `animate-roblox-characters`, `forgewright`, `roblox-ai-skills`, `roblox-dev-skill` e `vfxskill`.
 
-### 2.3 Correções propostas (nenhuma aplicada; esperam OK)
-| # | Correção | Efeito |
-| --- | --- | --- |
-| C1 | Copiar o `SKILL.md` (e o `metadata.json`) do repositório oficial MSayib/roblox-dev-skill (MIT) para a biblioteca e para o projeto, em UTF-8 sem BOM | `roblox-dev-skill` passa a carregar |
-| C2 | Regravar os SKILL.md com BOM em UTF-8 limpo | Descrição legível no menu de skills |
-| C3 | Acrescentar `"dark": Path(r"C:\Users\Kanex\dark"),` em PROJETOS (`gerar_catalogo.py`) e rodar o script | O CATALOGO passa a mostrar o DARK |
-| C4 | Desligar no DARK as 19 skills redundantes da seção 5.2 (tirar da pasta do projeto; continuam na biblioteca) | Menos tokens por sessão e menos instrução conflitante |
-| C5 | Rastrear `.claude\skills` e `.claude\agents` no Git **ou** pôr no `.gitignore` | Hoje 25 arquivos estão rastreados e o resto está solto |
+### 2.3 Correções C1–C5 (aplicadas em 30/11/2026, com OK do Kainã)
+
+| # | Correção | Efeito | Resultado em 30/11/2026 |
+| --- | --- | --- | --- |
+| C1 | Copiar o `SKILL.md` (e o `metadata.json`) do repositório oficial MSayib/roblox-dev-skill (MIT) para a biblioteca e para o projeto, em UTF-8 sem BOM | `roblox-dev-skill` passa a carregar | ✅ `SKILL.md`, `metadata.json` (v2.23.0) e `LICENSE` (MIT) copiados da cópia da quarentena, conferidos byte a byte. A skill carrega. Causa: a instalação de 29/11 deixou o `SKILL.md` solto na raiz do repositório; essa cópia foi para `DARK-brutos\backups\` |
+| C2 | Regravar os SKILL.md com BOM em UTF-8 limpo | Descrição legível no menu de skills | ✅ 145 SKILL.md (projeto e biblioteca) sem BOM e com os acentos consertados. A conferência depois da correção achou 0 pendentes |
+| C3 | Acrescentar `"dark": Path(r"C:\Users\Kanex\dark"),` em PROJETOS (`gerar_catalogo.py`) e rodar o script | O CATALOGO passa a mostrar o DARK | ✅ O CATALOGO mostra o DARK, e o `pacotes\dark.txt` agora é gerado pelo script (68 skills). O antigo, escrito à mão, não tinha `obsidian-cli`, `obsidian-markdown`, `systematic-debugging` nem `verification-before-completion` |
+| C4 | Desligar no DARK as 19 skills redundantes da seção 5.2 (tirar da pasta do projeto; continuam na biblioteca) | Menos tokens por sessão e menos instrução conflitante | ✅ 18 saíram do projeto (86 → 68). A `roblox-vfx` ficou, porque a seção 5.2 só a tira "se o `vfxskill` entrar" (teste na seção 9.1) |
+| C5 | Rastrear `.claude\skills` e `.claude\agents` no Git **ou** pôr no `.gitignore` | Hoje 25 arquivos estão rastreados e o resto está solto | ✅ Opção `.gitignore`: a biblioteca é a fonte. Os 24 arquivos de skills saíram do índice e continuam no disco; o `.claude\settings.json` segue no Git. Como refazer as pastas: `docs/ESTADO.md` → "Skills e agentes" |
+
+Backups de antes das correções: `C:\Users\Kanex\DARK-brutos\backups\` (`dark-claude-antes-C1-C5-30-11-2026.tgz`, `biblioteca-skillmd-dark-antes-C1-C5-30-11-2026.tgz`, `biblioteca-pacotes-catalogo-antes-C3-30-11-2026.tgz`).
+Achado fora de C1–C5 (não mexi): a `scenario-blender-expert` do projeto (18/11) é mais velha que a da biblioteca (29/11). Atualizar é decisão do Kainã.
 
 ---
 
@@ -229,6 +236,7 @@ Regra: **uma ferramenta principal por função e no máximo uma alternativa.** O
 ### 5.2 Candidatas a desligar no DARK (19; continuam na biblioteca)
 `3d-modeling`, `modeling`, `texturing`, `shader-techniques`, `blender-3d-modeling`, `blender-automation`, `game-developer` (Unity/Unreal), `fw-roblox-engineer` (sem licença; duplica `scenario-roblox-expert`), `roblox-3d-model` (serviços externos), `roblox-map` (mundo por código, contra a regra 9), `roblox-vfx` (estilo anime; se o `vfxskill` entrar), `scenario-blender-blockout`, `bx-hard-surface`, `bx-lookdev`, `bx-lighting`, `bx-historical-worlds`, `bx-biome-worlds`, `bx-cosmic-eldritch-horror`, `bx-horror-style`.
 Também: os 5 agentes `roblox-asset-*` só funcionam com o orquestrador da SyphoDev, que não está instalado. `bx-blender-director` compete com `scenario-blender-expert` como roteador: manter só como consulta.
+**Aplicado em 30/11/2026 (C4):** as 18 primeiras saíram do projeto e continuam na biblioteca. A `roblox-vfx` ficou até a decisão sobre o `vfxskill` (seção 9.1). Os 5 agentes `roblox-asset-*` continuam no projeto (tirar não fazia parte de C1–C5).
 
 ---
 
@@ -728,13 +736,10 @@ Só depois de aprovar os pilotos se escala a produção.
 
 ## 15. Os quatro estados (resumo)
 
-- **✅ Já temos e validado:** Blender 5.2 com Rigify e Node Wrangler; Geometry Nodes; ferramentas Roblox via rokit; MCP do Studio (skills `rbx-*`, geradores de rascunho); Tripo Pro; skills `scenario-*`, `bx-*` principais e `ash-*`; texturas, céu e HDRI CC0; arquivo-base do Blender; `enviar-asset.ps1`, `reduzir-textura.py`, `rodar-luau.ps1`.
+- **✅ Já temos e validado:** Blender 5.2 com Rigify e Node Wrangler (ligados em 30/11); Geometry Nodes; ferramentas Roblox via rokit; MCP do Studio (skills `rbx-*`, geradores de rascunho); Tripo Pro; skills `scenario-*`, `bx-*` principais e `ash-*`; texturas, céu e HDRI CC0; arquivo-base do Blender; `enviar-asset.ps1`, `reduzir-textura.py`, `rodar-luau.ps1`; `roblox-dev-skill`, encoding dos SKILL.md e `gerar_catalogo.py` (corrigidos em 30/11, seção 2.3).
 - **🔧 Já temos, precisa de ajuste:**
-  - `roblox-dev-skill` (sem SKILL.md);
   - `animate-roblox-characters` (testar no 5.2);
-  - encoding dos SKILL.md;
-  - `gerar_catalogo.py` sem o DARK;
-  - 19 skills redundantes;
+  - `roblox-vfx`: fica ou sai, decisão sua. O `vfxskill` foi testado em 30/11 e a recomendação é trocar (seção 16, item 3). As outras 18 redundantes saíram em 30/11;
   - 10 peças `CEN_*` não revisadas;
   - 450 animações genéricas sem triagem;
   - personagens do Tripo não listados;
@@ -756,27 +761,31 @@ Só depois de aprovar os pilotos se escala a produção.
 ---
 
 ## 16. Decisões pendentes do dono
-1. Aplicar as correções C1–C5 (seção 2.3)?
-2. Desligar as 19 skills redundantes no DARK?
-3. `vfxskill` (adnvli) entra no lugar da `roblox-vfx` no DARK? O agente 5 comparou as duas (seção 9.1) e **recomenda que sim**.
-4. Instalar as extensões grátis do Blender da seção 15 (vão para o Blender inteiro, não só para o DARK)?
+1. ~~Aplicar as correções C1–C5?~~ ✅ Aplicadas em 30/11/2026 (seção 2.3).
+2. ~~Desligar as 19 skills redundantes no DARK?~~ ✅ 18 de 19 em 30/11 (C4); a `roblox-vfx` depende do item 3.
+3. `vfxskill` (adnvli) entra no lugar da `roblox-vfx` no DARK? O agente 5 comparou as duas (seção 9.1) e **recomenda que sim**. **Testado em 30/11 (isolado, sem envio):**
+   - a poeira de cinza e a brasa ficaram boas;
+   - a fumaça do Vazio saiu com cara de anime e não serve;
+   - a skill é leve (89 linhas contra 1.301).
+   - Detalhes em `PLANO_DE_PRODUCAO_DARK.md` §7.1 e `C:\Users\Kanex\DARK-brutos\teste-vfxskill-30-11\RESULTADO.md`. **Falta só o seu sim.**
+4. Instalar as extensões grátis do Blender da seção 15 (vão para o Blender inteiro, não só para o DARK)? **Respondido em 30/11:** só Rigify e Node Wrangler (já ligados). Outros complementos, só com nova autorização.
 5. Baixar o Material Maker (programa portátil, oficial)?
 6. Listar os personagens do site do Tripo pelo Chrome (só leitura)?
-7. Pagos (Cascadeur Indie, Gaea Indie): só depois do piloto.
+7. Pagos (Cascadeur Indie, Gaea Indie): **respondido em 30/11:** nada de compra, assinatura ou crédito. Pagos só aparecem como alternativa futura nos relatórios.
 8. **Narrativa (agente 6):**
-   - a. Dar papel e dimensão a cada um dos 94 personagens do Redesign. **Isso bloqueia** a bíblia de chefes e de NPCs.
+   - a. Dar papel e dimensão a cada um dos 94 personagens do Redesign. **Isso bloqueia** a bíblia de chefes e de NPCs. (30/11: o agente `arquiteto-de-personagens` foi criado para propor esse mapa; o canon continua sendo decisão do Kainã.)
    - b. "O Vazio Coroado" e "fragmento da coroa", que só aparecem na planilha: manter, trocar ou descartar?
    - c. Trocar o termo "Oco" (GD-013)?
    - d. Deixar pular a cutscene já na 1ª vez? A recomendação é **sim**, segurando o botão.
-   - e. Verba de voz para o lançamento: ator, ElevenLabs ou os dois? Conta nova e pagamento só com autorização.
+   - e. Verba de voz para o lançamento: ator, ElevenLabs ou os dois? **Respondido em 30/11:** sem atores e sem serviço pago por enquanto; voz local e grátis (teste Piper × Chatterbox, PLANO parte 8.2).
    - f. A conta KANEXPRO9601 tem **ID verificada**? Isso muda a cota de áudio e é obrigatório para vídeo.
    - g. CUT-001 fala em "Pessoa 2", mas o projeto é solo. A sugestão é trocar para "o Kainã consegue montar uma cena simples sozinho".
    - h. A entrada de chefe dura 5–10 s em um documento e 5–15 s em outro. A sugestão é 8–10 s, com no máximo 15 s.
 9. **VFX e áudio (agente 5):**
    - a. Escrever `tools\montar-flipbook.py`?
    - b. Baixar o Effekseer e o Audacity (ambos grátis)?
-   - c. EmberGen: não comprar agora (a Black Friday de US$ 210 acaba em 30/11). Reavaliar pelo teste grátis depois do piloto.
-   - d. IA de áudio (ElevenLabs US$ 6/mês, Suno Pro US$ 10/mês, Higgsfield, que treina com o que você gera): só depois do piloto.
+   - c. EmberGen: **respondido em 30/11:** não comprar. O teste grátis do JangaFX está ativo e serve só para avaliar, no P3 e no P6 (PLANO parte 16).
+   - d. IA de áudio (ElevenLabs US$ 6/mês, Suno Pro US$ 10/mês, Higgsfield, que treina com o que você gera): **respondido em 30/11:** nada de assinatura nem crédito.
    - e. Pedir orçamentos a um compositor para os temas de chefe e da Âncora?
    - f. Que aparência dar aos "Rios de Sangue" do GDD? A sugestão é seiva ou cera brilhante.
    - g. Aprovar as cores por família (9.5) e o orçamento de VFX (9.3) depois de medir no P2.

@@ -34,3 +34,19 @@
   - conferir que o que foi baixado no teste continua liberado depois de cancelar;
   - cancelar antes da cobrança.
 - **`.env` no Drive** ("Código DARK (do PC)"): fica lá por decisão do Kainã (o Drive é só dele). Não sugerir apagar de novo.
+- **Sem compras (30/11/2026):** nada na Black Friday nem em outra promoção, nenhuma assinatura e nenhum crédito. Primeiro vêm as ferramentas grátis, as já instaladas, as bibliotecas baixadas e o teste do JangaFX. Ferramenta paga só aparece nos documentos como alternativa futura.
+- **JangaFX em teste grátis** (ativado no download, em 29/11/2026; 30 dias): EmberGen, LiquiGen, IlluGen e GeoGen podem ser usados quando ajudarem de verdade, principalmente nos pilotos P3 e P6, para comparar com as bibliotecas grátis.
+  - O que sai do teste **não vai para o jogo publicado**: a licença de teste não permite uso comercial.
+  - Se um resultado do teste for aprovado, anote antes da publicação como ele será refeito com uma ferramenta liberada.
+- **Estrutura dos mundos: opção C (30/11/2026).** Fica a estrutura aprovada no GDD, com o escopo da 1.0 sem mudança. A ideia de "4 mundos básicos + 1 central" não altera a estrutura. Qualquer ideia diferente fica como proposta separada em `docs/propostas/`.
+- **Três finais: ideia nova, ainda não aprovada (30/11/2026).** Não é canon nem conteúdo da 1.0, e o GDD não muda por causa dela. As formas de fazer e o impacto na história estão em `docs/propostas/tres-finais.md`. Em qual atualização entra, quem decide é o Kainã.
+- **Eventos: modelo aprovado (30/11/2026).**
+  - 1 evento principal por mês + 2 ou 3 atividades menores em rotação.
+  - Os eventos são reaproveitáveis: voltam em outros meses, com ajustes.
+  - A Lua Vermelha (do GDD) é um evento especial.
+  - Recompensa e conteúdo temporários são equilibrados: nada de poder que desequilibre o jogo, e o que for exclusivo volta depois, na rotação ou por outro caminho.
+  - O evento é sempre opcional e nunca trava a história. Liga e desliga sem atualizar o jogo (ConfigService).
+- **Monstros orgânicos: ChatGPT → Tripo (30/11/2026).** O Kainã gera a arte conceitual no ChatGPT. O Claude prepara a referência e gera o 3D no Tripo. Krita e Higgsfield são opcionais. Antes de gastar crédito: análise da imagem, dry-run, modelo e créditos estimados, e o OK do Kainã. O passo a passo está em `docs/pipeline-3d.md`.
+- **Blender (30/11/2026):** Rigify (rig dos monstros e chefes) e Node Wrangler (materiais) ficam ligados. Nenhum outro complemento externo entra sem autorização.
+- **Agentes narrativos (30/11/2026):** são só 2, o Arquiteto de Personagens e o Diretor Narrativo, em `.claude/agents`. Eles leem o GDD e estas decisões, e só gravam propostas em `docs/propostas/`. O canon muda só com o OK do Kainã.
+- **Voz sem atores (30/11/2026):** só voz sintética grátis e local (Piper e Chatterbox, testados em 30/11). Nada de serviço pago nem de crédito, e ninguém tem a voz clonada sem autorização. A escolha da voz ainda é do Kainã.
