@@ -25,20 +25,21 @@ Continue a construção do primeiro mundo do DARK, o Reino Cinzento, do ponto on
      - diretor-narrativo, para a história de cada área: por que aquele lugar existe e o que aconteceu ali;
      - arquiteto-de-personagens, para dizer quais monstros e NPCs vivem em cada área.
 
-3. TAMANHO DO MAPA. Rodei o jogo e atravessei o mapa em uns 5 a 10 minutos. Achei pouco.
-   - Meça o tamanho atual em studs e o tempo de travessia em linha reta, andando e correndo.
-   - A decisão atual é de uns 10.000 × 10.000 studs por dimensão (docs/decisoes.md). O limite seguro de precisão é ≈20.000 studs a partir do centro.
-   - Me traga 2 ou 3 opções em linguagem simples:
-     - o tamanho de cada uma;
-     - quanto tempo leva para atravessar em linha reta e pelo caminho de verdade;
-     - quanto conteúdo a mais cada uma exige para não ficar vazia;
-     - o efeito no celular.
-   - Junte as técnicas de "parecer maior": caminho sinuoso, subidas, neblina, marcos visíveis de longe, atalhos que se abrem, áreas trancadas.
-   - Não mude a decisão sem o meu OK.
+3. TAMANHO DO MAPA (decidido em 30/11, está em docs/decisoes.md):
+   - Atravessar o Reino Cinzento em linha reta, andando, leva no mínimo 20 a 25 minutos: ≈ 19.000 a 24.000 studs de lado (≈ 6 a 7 km), centralizado na origem.
+   - Hoje o mapa tem uns 5 a 10 minutos de travessia. Meça o atual e planeje o novo neste tamanho.
+   - Desenho souls-like:
+     - o caminho nunca é reto: tem subidas, desvios, neblina e inimigos;
+     - portões trancados e chaves (a porta fechada obriga a seguir outro caminho);
+     - atalhos que só abrem depois;
+     - marcos visíveis de longe.
+   - Mapa cheio, nunca vazio: vilas, casas, NPCs, missões e tarefas secundárias e segredos, para desviar da história principal. Meta: algo interessante a cada 30 a 60 segundos de caminhada.
+   - Peça ao diretor-narrativo e ao arquiteto-de-personagens as propostas das missões secundárias e de quem vive em cada lugar.
+   - StreamingEnabled é obrigatório, para o celular carregar só o que está perto do jogador.
 
-4. DEPOIS DO MEU OK, nesta ordem:
+4. ORDEM DO TRABALHO (cada etapa só depois do meu OK):
    1. Etapa 0: backup .rbxm do mundo atual em 99_Arquivo antes de apagar qualquer coisa. Apagar e refazer já está autorizado.
-   2. Planta do mundo vista de cima, com as áreas da Etapa 3 (Aldeia inicial, Estrada do Rei e ponte quebrada, Floresta Podre, Cemitério e Catacumbas…), o caminho principal, os marcos e os atalhos. Me mostre antes de construir.
+   2. Planta do mundo vista de cima, no tamanho novo, com as áreas da Etapa 3, as vilas e as missões secundárias (Aldeia inicial, Estrada do Rei e ponte quebrada, Floresta Podre, Cemitério e Catacumbas…), o caminho principal, os marcos e os atalhos. Me mostre antes de construir.
    3. Relevo esculpido (P6) e limites do mapa.
    4. Piloto P1 (arco gótico + muralha com MAT_PedraAntiga) no padrão de qualidade.
    5. Depois, área por área, com terreno, materiais PBR, grama, vegetação, construções e iluminação.
