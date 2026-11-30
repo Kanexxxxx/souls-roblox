@@ -1,36 +1,36 @@
-# Passagem — 28/11/2026 (sessão 2)
+# Passagem — 29/11/2026 (análise de produção, à espera das respostas)
 
-## Feito
-- Estilo B decidido. Pesquisa de assets completa em `docs/biblioteca-de-assets/` (00 a 08).
-- Baixado para `Drive-DARK`, tudo com `LICENCA.txt` e linha na aba Licenças: VFX (Unity Labs, Kenney, RPicster, Screaming Brain), áudio (Kenney ×4, Leohpaz), UI (Classic Dark Fantasy, Cinder), animações (Quaternius UAL 1 e 2, **13 pacotes do Mixamo**).
-- **Mundo (o foco pedido pelo Kainã):** 150 modelos do Poly Haven em `03_Modelos_3D\_Biblioteca\PolyHaven Modelos\<tema>\`, mais texturas e céus das 5 dimensões (tabela "Já baixado" em `04-kits-e-texturas.md`).
-- **Decisão (28/11):** nenhum personagem vem da internet. Os ~94 do Redesign saem do Tripo e depois são animados (registrado em `decisoes.md`). Os FBX de personagem do Mixamo foram para a Lixeira.
-- **Raio-X do mundo de teste (`ReinoCinzento`):**
-  - props do Tripo repetidos (50 pilares, 26 muros, 22 árvores), postos em simetria por código;
-  - terreno 62% Rock e 31% vazio, com Neon e Plastic fazendo papel de luz;
-  - nomes antigos do GDD e o nome de outro jogo.
-  - Dá para aproveitar a iluminação, e o código não depende do Workspace.
+## Feito hoje
 
-## Próximo passo
-1. **Apagar e refazer o mundo**, numa sessão própria e com o Studio aberto em modo edição (hoje só o Player estava aberto).
-   - Antes de apagar: exportar o `.rbxm` para `Drive-DARK\99_Arquivo`.
-   - Depois: terreno esculpido, MaterialVariant com as texturas baixadas, céu HDRI, props do Poly Haven reduzidos no Blender e peças do Tripo a partir da arte de `Ambientes`.
-2. **Megascans no Fab** (precisa do OK do Kainã para aceitar o EULA): ruínas, muros, lápides, ossos, caixões, peças góticas, Ice Cliff, pântano e rocha de caverna. No Fab também ficam o Motifect Combat e o Injured.
-3. Opcional:
-   - Mixamo de cena (rugidos e mortes, em `07-cutscenes.md`);
-   - Sonniss GDC 2026: 7,47 GB em `C:\Users\Kanex\DARK-brutos`, copiar só uns 70.
+- Manhã: pesquisa de ferramentas → `docs/PIPELINE_ARTE_E_MODELAGEM_DARK.md`. Os brutos estão em `C:\Users\Kanex\DARK-brutos\pesquisa-ferramentas-29-11\`.
+- Tarde: análise das 15 partes do prompt de continuidade → **`docs/PLANO_DE_PRODUCAO_DARK.md`**.
+- **Só leitura.** Nada foi instalado, apagado, gerado, exportado, enviado, comprado nem commitado. Planilha, GDD, CLAUDE.md e código não mudaram.
+- Principais achados:
+  - **JangaFX:** EmberGen, LiquiGen e GeoGen instalados; o IlluGen só foi baixado. Não há prova de que o teste começou. A Black Friday acaba em 30/11.
+  - **Blender:** nenhum dos 13 add-ons foi baixado. Rigify e Node Wrangler parecem desligados.
+  - **Animações e história:** 455 animações baixadas e 0 em R15. Os agentes narrativos não existem, e os "3 finais" não aparecem em nenhum doc.
+  - **Infraestrutura:** `registry = "test"` no `wally.lock` é inofensivo. Há 28 divergências (parte 1.4 do plano).
 
-## Notas técnicas
-- **Scripts reaproveitáveis** em `Drive-DARK\00_Gestão\_scripts do Claude\`:
-  - `registrar_licencas.py lote.json`;
-  - `baixar_ph_modelos.py`;
-  - `baixar_texturas_mundos.py` (sempre com `--simular` primeiro);
-  - rodar com `py -I -X utf8`.
-- **Poly Haven:** `api.polyhaven.com/files/<id>` (o FBX 1k vem com `include` das texturas). **ambientCG:** `/api/v2/full_json?id=X&include=downloadData` devolve o ZIP 1K-PNG.
-- **Mixamo:** o clique confiável é JS `focus()` no botão Download do modal mais a tecla Enter. A URL aceita `&query=`, e o Chrome traduz a página (Download vira Baixar). Nunca marcar "Do not show this warning".
-- **Fab:** `/i/listings/<uid>` e `/i/listings/search?is_free=1&q=...` pelo Chrome logado. Da Creator Store, nada com script.
-- **Tripo:** `anim rig` custa 25 créditos e `retarget` 10 por animação. Sempre `--dry-run` e OK do Kainã.
-- `list_roblox_studios` vazio quer dizer Studio fechado ou só o Player aberto.
+## Onde parou
+
+- Esperando as 11 respostas do Kainã (parte 15 do plano). A nº 1 é urgente: teste do JangaFX e Black Friday.
+- **Drive:** a planilha local (29/11 16:17) é mais nova que a do `H:` (28/11 21:19). A sincronização não foi rodada.
+- Ainda de antes: o diff do CLAUDE.md (1 linha em "Leia sob demanda") não foi aplicado. Os docs novos e as 86 skills estão fora do Git (C5).
+
+## Próximo passo (depois das respostas)
+
+1. Etapa 0: C1–C5 e registros desatualizados, mapa dos 94 personagens, backup `.rbxm` em `99_Arquivo`. Depois, apagar e refazer o mundo.
+2. Pilotos P1–P6 (parte 14). P3 e P6 só com OK para exportar no teste do JangaFX.
+3. Fatia vertical (Marco 2), depois o Reino Cinzento em lotes: dry-run → OK → gerar → revisar → integrar → testar no DEV.
+
+## Arquivos-chave
+
+`docs/PLANO_DE_PRODUCAO_DARK.md` · `docs/PIPELINE_ARTE_E_MODELAGEM_DARK.md` · `docs/ESTADO.md` · planilha v3
 
 ## Decisões pendentes do Kainã
-- Aceitar o EULA do Fab (licença Individual grátis) para o Megascans e o Motifect.
+
+- **JangaFX:** o teste foi ativado? Comprar na Black Friday? (recomendo não)
+- **Mundo e história:** estrutura A/B/C (recomendo C), "3 finais" e modelo de eventos.
+- **Ferramentas:** criar os 2 agentes narrativos e o mapa dos 94; add-ons, Rigify e Node Wrangler; avaliar a vfxskill; teste de voz (Piper ou Chatterbox).
+- **Correções e arte:** C1–C5, os registros, a sincronização do Drive e a ferramenta para a arte orgânica dos monstros.
+- **Antigas (PIPELINE §16):** Sonniss, EULA do Fab, ID verificada, `Maw J Laygo.fbx`. Vazio Coroado, "Oco", pular cutscene, "Pessoa 2", "Rios de Sangue". Pagos só depois dos pilotos.
