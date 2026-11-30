@@ -10,7 +10,7 @@
   - O que presta: a luz, a neblina e o céu `DARK_*`, os 9 materiais `DARK_RC_*`, os 32 Megascans e os 27 Poly Haven convertidos, a `_Biblioteca` e as artes E01 a E20, que são o alvo.
   - O que será refeito: as 10 CEN (caixas de tijolo bege), os 14 `Hero_*`, o terreno e o espalhamento.
   - O StreamingEnabled está ligado. Falta pôr `Workspace.ModelStreamingBehavior = Improved`, que só dá para mudar à mão, nas Properties do Studio.
-  - Pedido aos agentes: `docs/propostas/reino-cinzento-areas-e-missoes.md` (diretor-narrativo) e `docs/propostas/reino-cinzento-quem-vive-onde.md` (arquiteto).
+  - Os agentes diretor-narrativo e arquiteto foram **pausados pelo Kainã** antes de escrever; ainda só liam. Os pedidos, os registros e como continuar estão em `C:\Users\Kanex\DARK-brutos\agentes-pausados-30-11\LEIA-ME.md`.
 
 ## Onde parou
 
@@ -21,7 +21,7 @@
 1. Etapa 0, o backup:
    - versão do place na nuvem (`save_place`);
    - `.rbxm` do mundo e do terreno em `Drive-DARK\99_Arquivo`, gerado pelo Luau na nuvem com SerializationService e conferido com o Lune.
-2. Planta vista de cima, em 24.000 × 24.000 studs, usando as propostas dos agentes. Tarefa da planilha: MUN-008.
+2. Planta vista de cima, em 24.000 × 24.000 studs (MUN-008). As propostas dos agentes entram quando o Kainã mandar retomá-los.
 3. Relevo P6 e limites do mapa (MUN-009 e MUN-010):
    - mapa de altura em 2×2 pedaços, porque cada importação vai até 16.384 studs;
    - o GeoGen serve só para avaliar.
@@ -36,6 +36,5 @@
 
 ## Pendências
 
-- As técnicas o Claude decide.
-- Do Kainã: OK da Etapa 0 e da planta, e o ModelStreamingBehavior. Quando chegar a hora: as vozes, o NG+ e a 1ª imagem de monstro.
+- As técnicas o Claude decide. Do Kainã: OK da Etapa 0 e da planta, e o ModelStreamingBehavior. Quando chegar a hora: as vozes, o NG+ e a 1ª imagem de monstro.
 - Ainda de antes: a linha do CLAUDE.md em "Leia sob demanda" não foi aplicada, porque o conteúdo não foi achado.
