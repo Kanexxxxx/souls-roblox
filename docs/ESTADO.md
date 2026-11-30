@@ -38,17 +38,27 @@ Para atualizar: rode o cálculo com `py` + openpyxl (agrupando por coluna B = Á
   - As tarefas MUN-009, MUN-010 e MUN-012 foram **reabertas**.
   - Refazer com terreno esculpido, Megascans e modelos gerados a partir da arte (veja `docs/fontes-de-assets.md`).
   - Raio-X de 28/11: o mundo publicado é teste (props repetidos em simetria, terreno 62% rocha, Neon como luz). O Kainã autorizou **apagar e refazer**; falta abrir o Studio em modo edição e exportar o `.rbxm` de backup antes.
+  - **Levantamento de 30/11** (Studio em edição):
+    - O mundo atual mede ≈ 2.050 × 2.050 studs, ou ≈ 2 min andando reto.
+    - Tem 2.451 pedras Poly Haven repetidas, e as ruínas ficam num canto pequeno (300 × 241 studs).
+    - O novo terá **24.000 × 24.000 studs** (25 min; veja `docs/decisoes.md`).
+    - O que fica: a luz, a neblina e o céu `DARK_*`, os 9 materiais `DARK_RC_*` e o StreamingEnabled, que já está ligado.
+    - O que será refeito: o terreno, o espalhamento das pedras, as 10 CEN e os 14 `Hero_*`.
 - **Biblioteca de assets (28/11):** pesquisa completa em `docs/biblioteca-de-assets/`.
   - Baixados, todos com licença registrada: 150 modelos e 128 texturas e céus para as 5 dimensões, além de VFX, sons, interface e 15 pacotes de animação (Mixamo e Quaternius).
   - Megascans: já baixados e convertidos (30/11). Falta o Kainã confirmar que o EULA do Fab foi aceito.
-  - A contagem de 29/11 achou 32 Megascans e 27 Poly Haven convertidos (o inventário dizia 35 e 30): recontar na revisão.
+  - Recontagem de 30/11: 32 Megascans e 27 Poly Haven convertidos (PBR, 1024). O inventário dizia 35 e 30. Esses modelos são a base do kit do Reino Cinzento.
 - **Personagens:** valem os **94 do Redesign**, a versão 3, em `02_Arte_Conceitual\Personagens\Redesign (personagens únicos)`, com 4 vistas cada. Os números 12, 15, 30, 37, 40 e 41 não existem.
   - A v1 e a v2 foram para `99_Arquivo`.
   - Estilo contado em 28/11: **92 em blocos** (com textura realista), 1 misto (059) e 1 orgânico (051).
   - **Estilo decidido em 28/11 (opção B, `docs/decisoes.md`):** jogador e humanos em bloco; monstros e chefes orgânicos e realistas.
 - **Modelos 3D:**
   - Há 10 peças de cenário do Reino Cinzento em `03_Modelos_3D\Cenario_ReinoCinzento`: arco, árvore, casa em ruína, escada, muro, pilar, ponte, portão, rocha e torre. Foram feitas no Blender com texturas Poly Haven (tarefa MUN-001).
-  - Ainda **não foram conferidas** contra o padrão realista: abrir no Blender e decidir se ficam antes de usar no mapa novo.
+  - **Conferidas em 30/11** com render no Blender:
+    - São leves (de 1,3 mil a 17,7 mil triângulos), mas parecem caixas com tijolo bege repetido, nada góticas.
+    - Veredito: **refazer**. Servem só como rascunho de tamanho.
+    - Já estão no place como pacotes (`CEN_*_v01`), na pasta `DARK_AssetLibrary`.
+    - Na mesma pasta há 14 `Hero_*`, sem PBR e fora de escala, que também serão refeitos.
   - Nenhum personagem em 3D ainda.
 
 ## Ferramentas

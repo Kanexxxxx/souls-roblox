@@ -1,36 +1,41 @@
-# Passagem — 30/11/2026 (respostas do Kainã aplicadas)
+# Passagem — 30/11/2026 (noite: Reino Cinzento, levantamento feito)
 
 ## Feito hoje
 
-- Respostas de 30/11 viraram decisão em `docs/decisoes.md`: sem compras, JangaFX só para avaliar (vence ≈29/12), opção C, eventos, monstros ChatGPT → Tripo, Blender, agentes e voz.
-- **Plano** (`docs/PLANO_DE_PRODUCAO_DARK.md`): notas de 30/11 em cada parte e a **parte 16** (respostas, o que foi feito e o que falta).
-- **Três finais:** proposta em `docs/propostas/tres-finais.md`, fora do canon e da 1.0.
-- **Correções C1–C5:** feitas, com backup em `C:\Users\Kanex\DARK-brutos\backups\`. O projeto ficou com 68 skills e 7 agentes, fora do Git.
-- **Agentes:** `arquiteto-de-personagens` e `diretor-narrativo` criados; só gravam propostas.
-- **Blender:** Rigify e Node Wrangler ligados.
-- **Testes:** voz Piper × Chatterbox (PLANO 8.2; para ouvir: `DARK-brutos\teste-voz-30-11\saida\ouvir.html`) e vfxskill isolada (PLANO 7.1).
-- PIPELINE e ESTADO atualizados. Progresso: **2,9%** (25 de 859).
-- **Planilha:** a local continha tudo o que estava no Drive e mais 4 notas, então virou a versão mesclada (backup das duas em `DARK-brutos\backups\planilha-30-11\`). AMB-009 está Feito; SOM-001 e GD-084 estão em andamento.
-- Drive sincronizado (sem apagar nada) e GitHub em dia.
-- À noite: 5 agentes `roblox-asset-*` fora do projeto (guardados), `scenario-blender-expert` de 29/11, aba Ferramentas da planilha atualizada.
+- As respostas de 30/11 viraram decisão em `docs/decisoes.md`: sem compras, JangaFX só para avaliar, opção C, eventos, monstros ChatGPT → Tripo, Blender, agentes e voz. O plano ganhou a parte 16, e os três finais estão em `docs/propostas/tres-finais.md`.
+- **Reino Cinzento grande** (`docs/decisoes.md`): 20 a 25 min de travessia, desenho souls-like e mapa cheio. O prompt de trabalho é `docs/prompt-continuar-mundo.md`.
+- **Levantamento do mundo** (item 1 do prompt; detalhes no `docs/ESTADO.md`):
+  - O Studio está com o DARK [DEV] aberto em edição. O Blender está fechado, e o complemento MCP dele está desatualizado; o Blender sem janela, pela linha de comando, funciona.
+  - O mundo atual mede ≈ 2.050 × 2.050 studs (≈ 2 min andando reto). Está cinza e vazio, sem vegetação, com 2.451 pedras repetidas e as ruínas num canto.
+  - O que presta: a luz, a neblina e o céu `DARK_*`, os 9 materiais `DARK_RC_*`, os 32 Megascans e os 27 Poly Haven convertidos, a `_Biblioteca` e as artes E01 a E20, que são o alvo.
+  - O que será refeito: as 10 CEN (caixas de tijolo bege), os 14 `Hero_*`, o terreno e o espalhamento.
+  - O StreamingEnabled está ligado. Falta pôr `Workspace.ModelStreamingBehavior = Improved`, que só dá para mudar à mão, nas Properties do Studio.
+  - Pedido aos agentes: `docs/propostas/reino-cinzento-areas-e-missoes.md` (diretor-narrativo) e `docs/propostas/reino-cinzento-quem-vive-onde.md` (arquiteto).
 
 ## Onde parou
 
-- Tudo o que dependia das respostas foi feito. O resto espera o Kainã (lista abaixo).
-- Ainda de antes: a linha do CLAUDE.md em "Leia sob demanda" ficou sem aplicar, porque o conteúdo não foi achado.
+- O resumo do levantamento foi mostrado ao Kainã. Falta o OK dele para a **Etapa 0** (backup) e para desenhar a planta.
 
-## Próximo passo (foco do Kainã: primeiro mundo + história + roteiro)
+## Próximo passo (ordem do prompt; cada etapa só com OK)
 
-1. Diretor Narrativo: história principal e roteiro do Reino Cinzento (com os três finais como proposta). Depois, o Arquiteto faz as fichas dos personagens desse mundo.
-2. Com o roteiro pronto: contar as falas e dar o custo exato da voz (grátis × ElevenLabs).
-3. Demonstração em ação: vfxskill × `roblox-vfx` lado a lado (o Kainã escolhe vendo).
-4. Montar o Reino Cinzento (Etapa 0: backup `.rbxm` antes de apagar o mundo de teste).
+1. Etapa 0, o backup:
+   - versão do place na nuvem (`save_place`);
+   - `.rbxm` do mundo e do terreno em `Drive-DARK\99_Arquivo`, gerado pelo Luau na nuvem com SerializationService e conferido com o Lune.
+2. Planta vista de cima, em 24.000 × 24.000 studs, usando as propostas dos agentes. Tarefa da planilha: MUN-008.
+3. Relevo P6 e limites do mapa (MUN-009 e MUN-010):
+   - mapa de altura em 2×2 pedaços, porque cada importação vai até 16.384 studs;
+   - o GeoGen serve só para avaliar.
+4. Piloto P1: arco gótico com muralha.
+5. Área por área (MUN-025 a MUN-033).
+
+- Depois disso, o que já estava na fila: roteiro do Reino Cinzento, custo da voz e a demonstração vfxskill × `roblox-vfx`.
 
 ## Arquivos-chave
 
-`docs/decisoes.md` (fim) · `docs/PLANO_DE_PRODUCAO_DARK.md` (parte 16) · `docs/ESTADO.md` · planilha v3
+`docs/prompt-continuar-mundo.md` · `docs/decisoes.md` · `docs/PLANO_DE_PRODUCAO_DARK.md` (partes 14 e 16) · `docs/ESTADO.md` · planilha v3
 
 ## Pendências
 
-- Técnicas (skills, agentes, ferramentas): o Claude decide; não perguntar ao Kainã.
-- Do Kainã, só quando chegar a hora: ouvir as vozes (`DARK-brutos\teste-voz-30-11\saida\ouvir.html`), NG+ (talvez) e a 1ª imagem de monstro do ChatGPT.
+- As técnicas o Claude decide.
+- Do Kainã: OK da Etapa 0 e da planta, e o ModelStreamingBehavior. Quando chegar a hora: as vozes, o NG+ e a 1ª imagem de monstro.
+- Ainda de antes: a linha do CLAUDE.md em "Leia sob demanda" não foi aplicada, porque o conteúdo não foi achado.
